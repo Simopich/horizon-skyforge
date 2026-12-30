@@ -431,23 +431,99 @@ def main():
             dep_ids.append(title_to_id[dt])
         q["deps"] = dep_ids
 
-    # Auto-layout per chapter: clean 5-row grid, scrollable/pannable horizontally
-    # Canvas visible area is ~188x194 (nodes 24x24). Start x=12, y=22, step x=42, step y=34.
+    # Auto-layout per chapter using a clean topological layered DAG layout:
+    # 1) Assign column = longest intra-chapter dependency chain depth.
+    # 2) Reduce edge crossings with 4 sweeps of barycenter ordering (parents + children).
+    # 3) Center each column vertically within a clean 4-row-tall band inside the 188x194 canvas
+    #    (nodes 24x24, header strip y=0..16, generous gaps so arrows flow cleanly left -> right).
     by_ch: dict[int, list[int]] = {}
     for i, q in enumerate(Q):
         by_ch.setdefault(q["chapter"], []).append(i)
 
+    STEP_X = 46.0
+    STEP_Y = 38.0
+    BASE_X = 16.0
+    CENTER_Y = 104.0  # center of visible canvas band [22..186]
+
     for ch_id, qids in by_ch.items():
-        cols = 0
-        for local_idx, qid in enumerate(qids):
-            col = local_idx // 4
-            row = local_idx % 4
-            # Slight vertical stagger on odd columns for clean diagonal arrows
-            stagger = 8.0 if (col % 2 == 1) else 0.0
-            Q[qid]["x"] = round(14.0 + col * 42.0, 1)
-            Q[qid]["y"] = round(24.0 + row * 38.0 + stagger, 1)
-            Q[qid]["order"] = local_idx
-            cols = max(cols, col + 1)
+        ch_set = set(qids)
+        parents = {qid: [d for d in Q[qid]["deps"] if d in ch_set] for qid in qids}
+        children: dict[int, list[int]] = {qid: [] for qid in qids}
+        for qid in qids:
+            for p in parents[qid]:
+                children[p].append(qid)
+
+        # Compute topological column (longest path from chapter roots)
+        depth_memo: dict[int, int] = {}
+
+        def get_depth(nid: int) -> int:
+            if nid in depth_memo:
+                return depth_memo[nid]
+            ps = parents[nid]
+            d = 0 if not ps else max(get_depth(p) for p in ps) + 1
+            depth_memo[nid] = d
+            return d
+
+        cols: dict[int, list[int]] = {}
+        for qid in qids:
+            d = get_depth(qid)
+            cols.setdefault(d, []).append(qid)
+
+        max_col = max(cols) if cols else 0
+        # Keep initial stable order by original index
+        for c in cols:
+            cols[c].sort()
+
+        # Limit overly tall columns (> 4 nodes) by flowing overflow into the next empty/smaller layer
+        # only if total chapter stays readable — actually wrap max 4 rows per sub-column cleanly!
+        # First assign initial wrapped columns preserving DAG left-to-right flow
+        wrapped_cols: list[list[int]] = []
+        for c in range(max_col + 1):
+            layer = cols.get(c, [])
+            if not layer:
+                continue
+            for start in range(0, len(layer), 4):
+                wrapped_cols.append(layer[start : start + 4])
+
+        # Crossing reduction: barycenter sort within each column (2 forward + 2 backward passes)
+        def pos_map() -> dict[int, float]:
+            pm: dict[int, float] = {}
+            for col_nodes in wrapped_cols:
+                n = len(col_nodes)
+                for r, nid in enumerate(col_nodes):
+                    pm[nid] = r - (n - 1) * 0.5
+            return pm
+
+        for _ in range(3):
+            pm = pos_map()
+            for ci in range(1, len(wrapped_cols)):
+                def key_fwd(nid: int, ci: int = ci) -> float:
+                    ps = [p for p in parents[nid] if p in pm]
+                    if not ps:
+                        return pm[nid]
+                    return sum(pm[p] for p in ps) / len(ps)
+                wrapped_cols[ci].sort(key=key_fwd)
+                pm = pos_map()
+            for ci in range(len(wrapped_cols) - 2, -1, -1):
+                def key_bwd(nid: int, ci: int = ci) -> float:
+                    cs = [ch for ch in children[nid] if ch in pm]
+                    if not cs:
+                        return pm[nid]
+                    return sum(pm[ch] for ch in cs) / len(cs)
+                wrapped_cols[ci].sort(key=key_bwd)
+                pm = pos_map()
+
+        # Assign final pixel coordinates (centered vertically, never colliding with header y<=18)
+        order_idx = 0
+        for ci, col_nodes in enumerate(wrapped_cols):
+            n = len(col_nodes)
+            total_h = (n - 1) * STEP_Y
+            top_y = max(24.0, CENTER_Y - total_h * 0.5 - 12.0)
+            for ri, qid in enumerate(col_nodes):
+                Q[qid]["x"] = round(BASE_X + ci * STEP_X, 1)
+                Q[qid]["y"] = round(top_y + ri * STEP_Y, 1)
+                Q[qid]["order"] = order_idx
+                order_idx += 1
 
     # Write TOML
     OUT_TOML.parent.mkdir(parents=True, exist_ok=True)
