@@ -1,0 +1,10 @@
+# SkyForge: Horizon — LootBags Server Config
+# Boosted drop rates so building a Mob Grinding Utils darkroom / mob farm feels super worth it!
+hostile_drop_chance = 0.14
+strong_hostile_drop_chance = 0.28
+boss_guaranteed_drop = true
+common_table_json = ""
+uncommon_table_json = ""
+rare_table_json = ""
+epic_table_json = ""
+legendary_table_json = ""

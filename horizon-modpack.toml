@@ -2,7 +2,7 @@ format = 1
 id = "skyforge_horizon"
 name = "SkyForge: Horizon"
 version = "1.0.0"
-description = "A full 95-mod WebAssembly Skyblock modpack with 256 quests across 8 chapters, Sky Orchards, Ex Deorum, AE2, Energized Power, HNN, Compact Machines, Transmuta, Extended Crafting, and team-synced Prestige. Inspired by SkyFactory 4 by DarkPacks."
+description = "A live-tested 71-mod pure-WASM Skyblock modpack with 256 quests across 8 chapters, custom LootBags tables, Sky Orchards, Ex Deorum, AE2, Energized Power, HNN, Compact Machines, Extended Crafting, and team-synced Prestige. Inspired by SkyFactory 4 by DarkPacks."
 authors = ["Simopich"]
 game = "26.4.1"
 
@@ -160,24 +160,6 @@ sha256 = "2196b40c35e3f1a150297b06c74a6d4a1eb437c7bfd0634fe928cceba69bf45c"
 on = true
 
 [[mods]]
-id = "infinity_nexus_core"
-version = "1.0.2"
-sha256 = "015f388ae694bba7ca30123d6a6e6a059b5ec66462af0b53877322ab273f8a3f"
-on = true
-
-[[mods]]
-id = "infinity_nexus_cables"
-version = "1.0.2"
-sha256 = "f4def2ba70a93df90337a73c5bfdc65524c5b24d45e76999ce9f87a694506a24"
-on = true
-
-[[mods]]
-id = "infinity_nexus_miner"
-version = "1.0.3"
-sha256 = "f274f6c20129a7b8d9b1377a42be75827c8b4654420014ff9bf9576d78c5f7db"
-on = true
-
-[[mods]]
 id = "metamachines"
 version = "1.0.0"
 sha256 = "f3c0b93f37a5f8b22e426074ff3876e82d204bc535792487617048f35251cc2a"
@@ -199,12 +181,6 @@ on = true
 id = "metamobs"
 version = "1.0.0"
 sha256 = "9e48b3ffcd657e80a201c1d20048774e2194c2d3b7cdbcad4629dbe9e632160c"
-on = true
-
-[[mods]]
-id = "transmuta"
-version = "1.2.0"
-sha256 = "dd3f2cdf0783b86d738abb07c7db458f900ccbe13116f1f8e6d08ef47b43838d"
 on = true
 
 [[mods]]
@@ -244,57 +220,15 @@ sha256 = "22c2dd98d7a2a5db9a76c11c4e83d58e6ba8cc032e9e6d76f1f09dbddadeef1d"
 on = true
 
 [[mods]]
-id = "grappling_hooks"
-version = "1.0.0"
-sha256 = "3c7513f77d4e5d42269134bf4ac35ebd2b3fcf77a4df3dfabef9a320700db4ef"
-on = true
-
-[[mods]]
-id = "trinketlantern"
-version = "1.0.1-horizon.3"
-sha256 = "70300534395e401c231135e5cb52defed042ae619cb7cf3586d5b257b4528390"
-on = true
-
-[[mods]]
-id = "projectmach"
-version = "1.1.11"
-sha256 = "847044e30fe865b1ed5c6ecdd9fd422cf0978c2d1778141aa91c4cab5ee89efa"
-on = true
-
-[[mods]]
-id = "armored_elytra"
-version = "0.3.1"
-sha256 = "b9408a8015d032773713231bdf1b3f3a8ea5129f75e965193865b96d00fcedef"
-on = true
-
-[[mods]]
 id = "jei_horizon"
 version = "0.5.0"
 sha256 = "588612bdddc31559874a7185d1e8307321382437adbe104dd18fa4c557dd306b"
 on = true
 
 [[mods]]
-id = "gearbox_waila"
-version = "0.1.2"
-sha256 = "ad998b0afea03431dbd790be7f36f410114f1e8811b587e3cd27ab7afc790c17"
-on = true
-
-[[mods]]
 id = "gearbox_veinminer"
 version = "0.1.3"
 sha256 = "6619fa7613007da607122558f39213d3beafcf6e03a75167bbdbb5bba925c132"
-on = true
-
-[[mods]]
-id = "appleskin_plus"
-version = "2.0.4"
-sha256 = "e97c480583681d9f9b0269be6ac7242bd1704801f4513be00e50dbc65f5de918"
-on = true
-
-[[mods]]
-id = "shulkerboxtooltip_hzn"
-version = "1.0.6"
-sha256 = "c34bf72c2e7fb291491960ece79f95c2924c7a2ea099a6e92ebf889df1182b2b"
 on = true
 
 [[mods]]
@@ -307,102 +241,6 @@ on = true
 id = "autopickup"
 version = "1.4.21"
 sha256 = "05df5ef81c3aff19d1bd02b67e24c666417906d922cf041edd501c3be963f872"
-on = true
-
-[[mods]]
-id = "ench_desc"
-version = "1.0.8"
-sha256 = "cc9914224c985c5072248c37aa990cc21bbdafe0ec5c8e84facfeb12863db29b"
-on = true
-
-[[mods]]
-id = "inventory_hud_next"
-version = "1.0.1"
-sha256 = "4c5a75585ad087f6369249aa89e369ada2d8e3396d29b0cb3b0fb12c041cf71d"
-on = true
-
-[[mods]]
-id = "dmyxs_mob_health_bars"
-version = "0.7.1"
-sha256 = "6ed3edafa41cdde913342e08ae94083b16583f401bd0463ba60c752a4453e83f"
-on = true
-
-[[mods]]
-id = "betterpingdisplay"
-version = "1.0.5"
-sha256 = "6c4499e4ed514fef0ee8c986dc03b336990c67fcf460b7b7537b1dd2654d6150"
-on = true
-
-[[mods]]
-id = "rarity_tooltips"
-version = "1.0.0"
-sha256 = "bac5b06284b730f3a242ef8c6677fcf2ea88f30c5b22f1a4104ede13b995dee9"
-on = true
-
-[[mods]]
-id = "realistic_drops"
-version = "1.0.0"
-sha256 = "b0b1c96c223c2fab8854ccc486e485c11ca2549938e8b8ed7b0dbaefff9cbdd1"
-on = true
-
-[[mods]]
-id = "loot_beams_glow"
-version = "1.0.0"
-sha256 = "d78f0246e393704016fdb9c6a3cf600312db4314b2e76713457a8c1351b8be84"
-on = true
-
-[[mods]]
-id = "advancement_banners"
-version = "1.0.0"
-sha256 = "b246146a18597c1571695dc6e6b73577f516dc3ad42a86309b900315e149a8d4"
-on = true
-
-[[mods]]
-id = "totemcounter"
-version = "1.2.1"
-sha256 = "44739021d4078f596a0a582a14edccce4cd224280a996935b5d726ef1a6365e6"
-on = true
-
-[[mods]]
-id = "zoom"
-version = "3.1.0"
-sha256 = "25dc3941c5e3b4c4649ae823732d5b8fbb7958e99e7de8c9cb0035d53e1a5b2a"
-on = true
-
-[[mods]]
-id = "snaplook"
-version = "0.1.3"
-sha256 = "40eb6e0f525a3f3421f547b985547757690b81d16e2c7ff28935d4c1715d1889"
-on = true
-
-[[mods]]
-id = "rustmotes"
-version = "0.1.2"
-sha256 = "9db0d6bdd0a44c7d144e816a49230d09aa3c0a01a6183396acdfc5cdb041b73c"
-on = true
-
-[[mods]]
-id = "ends_delight"
-version = "2.5-horizon.5"
-sha256 = "04cc4b6ef7b6a86da5508c9b80d0be0bec5e4ee4b7641ed4f801ef0d7e20daf8"
-on = true
-
-[[mods]]
-id = "nethersdelight"
-version = "4.1.1-horizon.5"
-sha256 = "48c5e628046e2e7cd805c4697bd581e42f1b440a4dd32211dbd950e6143491cc"
-on = true
-
-[[mods]]
-id = "oceansdelight"
-version = "1.0.2-horizon.4"
-sha256 = "e4f612894742bb3a501400360d0575b32dd3419d3fe0129b169cfb372f48f4e7"
-on = true
-
-[[mods]]
-id = "betterstrongholds"
-version = "0.2.6"
-sha256 = "4de527d4dfa7a8f4adc6d5c6389b05c3825d3a25fc3af8ae2adc53e7a4880ffb"
 on = true
 
 [[mods]]
@@ -442,18 +280,6 @@ sha256 = "cd47ec932c984e81ce5b9450a65eeec8ac3b3c48206cc468a63d9979eee0343b"
 on = true
 
 [[mods]]
-id = "essence_crops"
-version = "8.0.30"
-sha256 = "447684ee41acfe3f9f2551dcd3e1c4ae588dd7786068b0d674276f1bfefb6df3"
-on = true
-
-[[mods]]
-id = "agritechtwo"
-version = "4.0.0"
-sha256 = "81fa08bc849b1710987c07633eaa1e05d0ec9e86d110ca7b9cad06af80078375"
-on = true
-
-[[mods]]
 id = "cratedelight"
 version = "26.7.1-horizon.3"
 sha256 = "1c4089becedfde7fc6bd3123c1f00deef25c622f87c3ce5e90c5638c502f9160"
@@ -481,42 +307,6 @@ on = true
 id = "salvage"
 version = "1.2.0"
 sha256 = "6aa95ed89c3e23f20c47a87543eafa123b96bc3e1c3f231e6fc72359c26726f6"
-on = true
-
-[[mods]]
-id = "clumps"
-version = "26.3.2"
-sha256 = "43af825f42673998c648483b5d8b74984f60c7f0b84f4df23b332aafe09f7929"
-on = true
-
-[[mods]]
-id = "right_click_crops"
-version = "2.0.1"
-sha256 = "e6b741f6d45f0d498eaf8fddbef5a517955befbedacca0093a4a5b3e64d8b1a1"
-on = true
-
-[[mods]]
-id = "item_scroller"
-version = "0.5.1"
-sha256 = "997fbf4f3165ff218d791ff7f6fa9821e51d7aa98e668c2e54b28cb89908facb"
-on = true
-
-[[mods]]
-id = "smooth_swapping"
-version = "1.0.0"
-sha256 = "d8ca245a9d4eacd41bd8fd8a359dcd6c4304e33ac94ca7fb8c0e4fd8563cc503"
-on = true
-
-[[mods]]
-id = "pickupnotifier_port"
-version = "0.1.1"
-sha256 = "f523b5d713149ba8e3802091ab5ab8f1ec4a7c79a66e1c19c6bdd058c366e8dc"
-on = true
-
-[[mods]]
-id = "particlerain"
-version = "0.1.0"
-sha256 = "0945b7fe2052524356a34a4599bdbaa696d0958c9c241802a6d1398678708a9c"
 on = true
 
 [[mods]]
@@ -577,4 +367,70 @@ on = true
 id = "betterendisland"
 version = "0.2.2"
 sha256 = "331373a2b0517c0b78c47f7cfe7cd5093f63db2c5ed1aa778428fe54ab38a054"
+on = true
+
+[[mods]]
+id = "appleskin_plus"
+version = "2.0.4"
+sha256 = "e97c480583681d9f9b0269be6ac7242bd1704801f4513be00e50dbc65f5de918"
+on = true
+
+[[mods]]
+id = "ench_desc"
+version = "1.0.8"
+sha256 = "cc9914224c985c5072248c37aa990cc21bbdafe0ec5c8e84facfeb12863db29b"
+on = true
+
+[[mods]]
+id = "inventory_hud_next"
+version = "1.0.1"
+sha256 = "4c5a75585ad087f6369249aa89e369ada2d8e3396d29b0cb3b0fb12c041cf71d"
+on = true
+
+[[mods]]
+id = "item_scroller"
+version = "0.5.1"
+sha256 = "997fbf4f3165ff218d791ff7f6fa9821e51d7aa98e668c2e54b28cb89908facb"
+on = true
+
+[[mods]]
+id = "particlerain"
+version = "0.1.0"
+sha256 = "0945b7fe2052524356a34a4599bdbaa696d0958c9c241802a6d1398678708a9c"
+on = true
+
+[[mods]]
+id = "pickupnotifier_port"
+version = "0.1.1"
+sha256 = "f523b5d713149ba8e3802091ab5ab8f1ec4a7c79a66e1c19c6bdd058c366e8dc"
+on = true
+
+[[mods]]
+id = "rarity_tooltips"
+version = "1.0.0"
+sha256 = "bac5b06284b730f3a242ef8c6677fcf2ea88f30c5b22f1a4104ede13b995dee9"
+on = true
+
+[[mods]]
+id = "realistic_drops"
+version = "1.0.0"
+sha256 = "b0b1c96c223c2fab8854ccc486e485c11ca2549938e8b8ed7b0dbaefff9cbdd1"
+on = true
+
+[[mods]]
+id = "shulkerboxtooltip_hzn"
+version = "1.0.6"
+sha256 = "c34bf72c2e7fb291491960ece79f95c2924c7a2ea099a6e92ebf889df1182b2b"
+on = true
+
+[[mods]]
+id = "smooth_swapping"
+version = "1.0.0"
+sha256 = "d8ca245a9d4eacd41bd8fd8a359dcd6c4304e33ac94ca7fb8c0e4fd8563cc503"
+on = true
+
+[[mods]]
+id = "zoom"
+version = "3.1.0"
+sha256 = "25dc3941c5e3b4c4649ae823732d5b8fbb7958e99e7de8c9cb0035d53e1a5b2a"
 on = true

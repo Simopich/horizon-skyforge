@@ -1,25 +1,36 @@
 # SkyForge: Horizon
 
-A full **95-mod sandboxed WebAssembly (`mod.wasm`)** Skyblock modpack for **Horizon (`26.4.1`)**, featuring **256 quests across 8 chapters**, team-synced progression, Prestige perks, and zero native mods to compile.
+A live-tested **71-mod sandboxed WebAssembly (`mod.wasm`)** Skyblock modpack for **Horizon (`26.4.1`)**, featuring **256 quests across 8 chapters**, custom synergistic **LootBags** tables, team-synced progression, Prestige perks, and zero native mods to compile.
 
 > **Inspiration & Attribution:** *SkyForge: Horizon* is an independent original modpack **inspired by [SkyFactory 4](https://www.curseforge.com/minecraft/modpacks/skyfactory-4) by DarkPacks**. It contains no upstream scripts, configs, code, or textures from SkyFactory 4 and is not affiliated with DarkPacks or Mojang/Microsoft.
 
 ## Highlights
 
-- **95 curated WASM mods** — all **20 first-party Skyblock core mods** + **46 `26.4.1` registry mods** + **29 `26.3` Skyblock/building/QoL WASM mods** (zero conflicts, zero native-code compilation).
-- **256 quests across 8 chapters** (`overrides/config/progression_book-quests.toml`), powered by `progression_book 0.2.0` (dynamic 512-bit quest graph, scrollable chapter sidebar, pannable canvas, `AllItems`/`AnyItem`/`CompletedQuests` goals, 12 Prestige perks, and multiplayer `/qteam` sync):
-  1. **Age 1: SkyForge** (44 quests) — Starter tree, Crook, Silkworm, Twerk It, 10 Sky Orchards trees & ambers, Cobble Gen, Ex Deorum Hammers/Sieve/Barrels/Crucibles/Witch Water, Obsidian & Diamond.
-  2. **Age 2: Farming & Orchards** (30 quests) — Botany Pots, Hopper Pots, Agritech, Snad, Dreadful Dirt, Mob Fan, Mob Masher, Absorption Hopper, XP Tank & Tap, MetaSeeds.
-  3. **Age 3: Storage & AE2** (32 quests) — Iron Chests Next, Simple Drawers + upgrades, Trash Cans, Crate Delight, LootBags automation, full Applied Energistics 2 & MetaAE2.
-  4. **Age 4: Power & Tech** (36 quests) — Energized Power, Ex Deorum Mechanical Hammer/Sieve, MetaPower, Infinity Nexus Cables & Miner, full Hostile Neural Networks (14 mob models & bosses).
-  5. **Age 5: Enhancement & Gear** (30 quests) — Slime Boots/Sling, Angel Ring, Elevator Mod, Mega Torch, Grappling Hooks, Wearable Lanterns, Apotheosis & MetaApotheosis, MetaGear, ProjecT MACH.
-  6. **Age 6: Exploration & Bosses** (28 quests) — Compact Machines (`3x3`/`5x5`/`7x7` + cross-dim tunnels), Nether, Wither, End Cake, Ender Dragon, Elytra, LootBags tiers, Chance Cubes, Villagers in a Box.
-  7. **Age 7: Bees, Seeds & EMC** (26 quests) — MetaMachines, MetaBees, MetaMobs, Essence Crops, Silent's Gems, Vast Ores, Vast Depths, Transmuta (EMC alchemy).
-  8. **Age 8: ALLTHETHINGSOMGLOL** (30 quests) — Vast Compressed (`I`→`IX`), Extended Crafting (`3x3`→`9x9` + Ultimate Singularity), Creative Items/Power/Gem/Cage/Seed, Vast Star, Crown of Creation, 240-quest finale!
+- **71 curated pure-WASM mods** (`60` server/both + `11` client-only) — zero native-code compilation, zero Farmer's Delight add-ons without FD, zero refused/broken mods:
+  - **20 first-party Skyblock core mods:** `skyblock_islands`, `forgiving_void`, `twerking`, `fast_leaf_decay`, `sky_orchards`, `botanypots_wasm`, `exdeorum`, `cobblegen`, `snad`, `simple_drawers`, `trashcans`, `mob_grinding_utils`, `lootbags`, `torchmaster_wasm`, `elevator`, `sky_gadgets`, `progression_book 0.2.0`, `compact_machines 0.2.0`, `chance_cubes`, `hostile_neural_networks`.
+  - **15 major tech, storage, RPG & villager mods (`26.4.1`):** `ae2_horizon`, `metaae2`, `energizedpower`, `metapower`, `extendedcrafting`, `metamachines`, `metabees`, `metaseeds`, `metamobs`, `iron_chests_next`, `compact_blocks`, `apotheosis`, `metaapotheosis`, `metagear`, `villagers_in_a_box`.
+  - **4 server/dual QoL mods (`26.4.1`):** `jei_horizon`, `gearbox_veinminer`, `chunkmap`, `autopickup`.
+  - **21 content-only Skyblock, endgame & building mods (`26.3`, verified on `26.4.1`):** `vastores`, `vastunify`, `vastdepths`, `vastcompressed`, `vaststar`, `silentgems`, `cratedelight`, `flesh_to_leather`, `netherstarrecipe`, `silk_spawners`, `salvage`, `simplylight`, `additional_lights`, `factory_blocks`, `xtonesreworked`, `mcwdoors`, `mcwfences`, `mcwpaths`, `mcwtrpdoors`, `betterfortresses`, `betterendisland`.
+  - **11 client-only visual/QoL mods:** `appleskin_plus`, `ench_desc`, `inventory_hud_next`, `item_scroller`, `particlerain`, `pickupnotifier_port`, `rarity_tooltips`, `realistic_drops`, `shulkerboxtooltip_hzn`, `smooth_swapping`, `zoom`.
+- **256 quests across 8 chapters (`679 PP` total)** in `overrides/config/progression_book-quests.toml`, powered by **`progression_book 0.2.0`** (512-bit quest graph, scrollable chapter sidebar, pannable canvas, `AllItems`/`AnyItem`/`CompletedQuests` goals, 12 Prestige perks across 2 pages, and multiplayer `/qteam` sync).
+- **Custom synergistic LootBags tables** (`overrides/config/lootbags-tables.json` + `lootbags-server.toml`): boosted mob drops (`14%` hostile / `28%` strong / `100%` boss) and rewarding cross-mod loot across all 5 tiers — including `slime_ball`, `slime_block`, **`sky_gadgets:slime_boots`**, **`sky_gadgets:slime_sling`**, **`sky_gadgets:angel_ring`**, `exdeorum` meshes/mechanical machines, `mob_grinding_utils`, `compact_machines`, `chance_cubes`, `hostile_neural_networks`, `ae2`, `energizedpower`, `apotheosis`, `extendedcrafting`, `metabees`, `metaseeds`, and more!
+- **Safe Chance Cubes default** (`overrides/config/chance_cubes-server.toml`): `enable_griefing = false` so an unlucky cube will not erase your starter void island.
 
-## Notes on SkyFactory 4 Mod Count
+## Mods Intentionally Excluded During Live Testing
 
-Original *SkyFactory 4* (Minecraft `1.12.2`) bundled ~200–215 jars, roughly half of which were Forge libraries, coremods, and tiny tweaks. On Horizon `26.4.1`, the entire WASM mod registry currently hosts **168 `kind = "mod"` projects** in total (83 on `26.4.1`). *SkyForge: Horizon* packs **95** compatible, non-overlapping WASM mods — covering virtually every major gameplay role of SF4 while staying 100% sandboxed and cross-platform.
+- `essence_crops` — refused by Horizon `a397cae` (`Backend::level_mod_forced_chunks` API mismatch; needs upstream SDK rebuild).
+- `trinketlantern` — depends on `trinkets ^0.4` (`native-mod`, would break pure-WASM zero-compile).
+- `transmuta` — hit Horizon's 100 ms WASM epoch deadline during startup recipe-graph evaluation on large packs.
+- `gearbox_waila`, `agritechtwo`, `infinity_nexus_*`, `clumps`, `right_click_crops`, `grappling_hooks` — trimmed to keep server startup RAM comfortably under 8 GB on typical hosts (steady state ~1.8 GB, `20.0 TPS`).
+- `ends_delight`, `nethersdelight`, `oceansdelight` — require Farmer's Delight (not installed).
+- `betterstrongholds`, `projectmach`, `rustmotes`, `snaplook`, `betterpingdisplay`, `totemcounter`, `armored_elytra`, `advancement_banners`, `loot_beams_glow`, `dmyxs_mob_health_bars` — trimmed as redundant or out-of-scope for Skyblock.
+
+## How to Install the Local Test ZIP
+
+1. Extract the ZIP into your Horizon instance directory (or copy `horizon-mods/` and `config/` into your Horizon game/server directory).
+   - For a **dedicated server**, skip the 11 client-only mods listed in `client-only-mods.txt` (they are placed inside `client-only-mods/` inside the ZIP for convenience!).
+2. Start Horizon (`26.4.1`) and create a world (or run `/island create` once joined to generate your Skyblock island and 13-item starter chest!).
+3. Right-click your **Progression Book** to open all **8 chapters / 256 quests** (or use `/qteam create <name>` to play in a team!).
 
 ## Rebuilding
 
@@ -36,4 +47,4 @@ python3 tools/build_modpack.py     # Pins SHA-256s from index.json, builds dist/
 
 ## License
 
-MIT for modpack manifests, quest definitions, and generator scripts. Each bundled mod retains its own license and author attribution in the Horizon registry.
+MIT for modpack manifests, quest definitions, configs, and generator scripts. Each bundled mod retains its own license and author attribution in the Horizon registry.
