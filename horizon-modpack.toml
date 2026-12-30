@@ -6,7 +6,6 @@ description = "Early Alpha — a live-tested 70-mod pure-WASM Skyblock modpack w
 authors = ["Simopich"]
 game = "26.4.1"
 
-# NOTE: open PR #4489 (Skyblock (Void) world preset)
 [[mods]]
 id = "skyblock_islands"
 version = "0.2.0"
@@ -73,17 +72,17 @@ version = "0.1.0"
 sha256 = "549fb6c3e18b0dd6cc5a9da29d87ef5dab9bf08db8f34755665cedbeeaa89b9a"
 on = true
 
-# NOTE: open PR #4490 (3D wall-mounted XP Tap)
 [[mods]]
 id = "mob_grinding_utils"
 version = "0.1.1"
 sha256 = "863134a75f9d79c764c72cb4b389eec085274ff31d9689003623af06a5d41a90"
 on = true
 
+# NOTE: mod-data server.toml/tables.json overrides for .hpack
 [[mods]]
 id = "lootbags"
-version = "0.1.1"
-sha256 = "d32763e3427b59f2b8254a230aae0c76e9ab99143d4264f5ed13a2bb4cf091a2"
+version = "0.1.2"
+sha256 = "62620509ced534bd9a4cd7e12fcd76482e2defd7108e652f808150681bd6d1d6"
 on = true
 
 [[mods]]
@@ -104,23 +103,25 @@ version = "0.1.0"
 sha256 = "b3c7d78b49cbe4441e2c8e85f6ff086e1abb00702250d6386f13c9fbb6d2cb33"
 on = true
 
-# NOTE: open PR #4491 (16x16 required item icons & JEI tooltips)
+# NOTE: mod-data quests.toml fallback for .hpack overrides
 [[mods]]
 id = "progression_book"
-version = "0.2.1"
-sha256 = "79086f7d174a93d2b4c77def841564426d92ec4056f2dac03eb4f89fbe8ff371"
+version = "0.2.2"
+sha256 = "869157c8f4fa21abd755d08345e7c2171c307f574e3d85089eec5d66c8e30967"
 on = true
 
+# NOTE: open PR #4498 (singleplayer Loading Terrain fix)
 [[mods]]
 id = "compact_machines"
-version = "0.2.0"
-sha256 = "1540f4a5307cde88126d398727ee274bd511b05372134c1392f621a9db3966e1"
+version = "0.2.1"
+sha256 = "82e326c3a44e6f1d6f81ed5d86581b66e716f015cea0687061ed9d96cde02521"
 on = true
 
+# NOTE: mod-data server.toml fallback for .hpack overrides
 [[mods]]
 id = "chance_cubes"
-version = "0.1.0"
-sha256 = "34e13e15cada417e5fc36467074281f25401e7fe2ffb744a0e0bb271ea9e7727"
+version = "0.1.1"
+sha256 = "c99c6b0c8a0caadf18ff537976dfd0182ed88b99130486ca27f5bdc8707769c8"
 on = true
 
 [[mods]]

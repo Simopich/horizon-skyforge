@@ -114,20 +114,25 @@ CLIENT_ONLY_MODS = {
 }
 
 LOCAL_OVERRIDES = {
-    "skyblock_islands": (
-        "0.2.0",
-        "3dd14cff32adaf45eb642f9339d4a8909816b987f3fd086dfa2b5cef4673bf77",
-        "open PR #4489 (Skyblock (Void) world preset)",
-    ),
-    "mob_grinding_utils": (
-        "0.1.1",
-        "863134a75f9d79c764c72cb4b389eec085274ff31d9689003623af06a5d41a90",
-        "open PR #4490 (3D wall-mounted XP Tap)",
+    "compact_machines": (
+        "0.2.1",
+        "82e326c3a44e6f1d6f81ed5d86581b66e716f015cea0687061ed9d96cde02521",
+        "open PR #4498 (singleplayer Loading Terrain fix)",
     ),
     "progression_book": (
-        "0.2.1",
-        "79086f7d174a93d2b4c77def841564426d92ec4056f2dac03eb4f89fbe8ff371",
-        "open PR #4491 (16x16 required item icons & JEI tooltips)",
+        "0.2.2",
+        "869157c8f4fa21abd755d08345e7c2171c307f574e3d85089eec5d66c8e30967",
+        "mod-data quests.toml fallback for .hpack overrides",
+    ),
+    "chance_cubes": (
+        "0.1.1",
+        "c99c6b0c8a0caadf18ff537976dfd0182ed88b99130486ca27f5bdc8707769c8",
+        "mod-data server.toml fallback for .hpack overrides",
+    ),
+    "lootbags": (
+        "0.1.2",
+        "62620509ced534bd9a4cd7e12fcd76482e2defd7108e652f808150681bd6d1d6",
+        "mod-data server.toml/tables.json overrides for .hpack",
     ),
 }
 
