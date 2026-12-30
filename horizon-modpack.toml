@@ -1,15 +1,16 @@
 format = 1
 id = "skyforge_horizon"
 name = "SkyForge: Horizon"
-version = "1.0.0"
-description = "A live-tested 71-mod pure-WASM Skyblock modpack with 256 quests across 8 chapters, custom LootBags tables, Sky Orchards, Ex Deorum, AE2, Energized Power, HNN, Compact Machines, Extended Crafting, and team-synced Prestige. Inspired by SkyFactory 4 by DarkPacks."
+version = "0.1.0-alpha"
+description = "Early Alpha — a live-tested 70-mod pure-WASM Skyblock modpack with 256 quests across 8 chapters, custom LootBags tables, Skyblock (Void) world preset, Sky Orchards, Ex Deorum, AE2, Energized Power, HNN, Compact Machines, Extended Crafting, and team-synced Prestige. Inspired by SkyFactory 4 by DarkPacks."
 authors = ["Simopich"]
 game = "26.4.1"
 
+# NOTE: open PR #4489 (Skyblock (Void) world preset)
 [[mods]]
 id = "skyblock_islands"
-version = "0.1.0"
-sha256 = "91dd8be660c0e20187a9e66873d2533e19fe51a4775833536c4ba5ec86fba34a"
+version = "0.2.0"
+sha256 = "3dd14cff32adaf45eb642f9339d4a8909816b987f3fd086dfa2b5cef4673bf77"
 on = true
 
 [[mods]]
@@ -72,10 +73,11 @@ version = "0.1.0"
 sha256 = "549fb6c3e18b0dd6cc5a9da29d87ef5dab9bf08db8f34755665cedbeeaa89b9a"
 on = true
 
+# NOTE: open PR #4490 (3D wall-mounted XP Tap)
 [[mods]]
 id = "mob_grinding_utils"
-version = "0.1.0"
-sha256 = "e021bee0081097e881f870c16f218656210853658eef27f3272648da0f44b799"
+version = "0.1.1"
+sha256 = "863134a75f9d79c764c72cb4b389eec085274ff31d9689003623af06a5d41a90"
 on = true
 
 [[mods]]
@@ -102,11 +104,11 @@ version = "0.1.0"
 sha256 = "b3c7d78b49cbe4441e2c8e85f6ff086e1abb00702250d6386f13c9fbb6d2cb33"
 on = true
 
-# NOTE: pending PR (0.2.0 dynamic 512-quest book)
+# NOTE: open PR #4491 (16x16 required item icons & JEI tooltips)
 [[mods]]
 id = "progression_book"
-version = "0.2.0"
-sha256 = "fa2ffd8878b0e0dc9adf8abac8ed8a0f25c9b44241832677626c16f79029f006"
+version = "0.2.1"
+sha256 = "79086f7d174a93d2b4c77def841564426d92ec4056f2dac03eb4f89fbe8ff371"
 on = true
 
 [[mods]]
@@ -115,14 +117,12 @@ version = "0.2.0"
 sha256 = "1540f4a5307cde88126d398727ee274bd511b05372134c1392f621a9db3966e1"
 on = true
 
-# NOTE: open PR #4472
 [[mods]]
 id = "chance_cubes"
 version = "0.1.0"
 sha256 = "34e13e15cada417e5fc36467074281f25401e7fe2ffb744a0e0bb271ea9e7727"
 on = true
 
-# NOTE: open PR #4473
 [[mods]]
 id = "hostile_neural_networks"
 version = "0.1.0"
@@ -382,12 +382,6 @@ sha256 = "cc9914224c985c5072248c37aa990cc21bbdafe0ec5c8e84facfeb12863db29b"
 on = true
 
 [[mods]]
-id = "inventory_hud_next"
-version = "1.0.1"
-sha256 = "4c5a75585ad087f6369249aa89e369ada2d8e3396d29b0cb3b0fb12c041cf71d"
-on = true
-
-[[mods]]
 id = "item_scroller"
 version = "0.5.1"
 sha256 = "997fbf4f3165ff218d791ff7f6fa9821e51d7aa98e668c2e54b28cb89908facb"
@@ -407,8 +401,8 @@ on = true
 
 [[mods]]
 id = "rarity_tooltips"
-version = "1.0.0"
-sha256 = "bac5b06284b730f3a242ef8c6677fcf2ea88f30c5b22f1a4104ede13b995dee9"
+version = "1.0.1"
+sha256 = "defad0fbeb934a3248b4e6d52a0d2209b16e6943deb8b44842ad131afb5ee5e8"
 on = true
 
 [[mods]]

@@ -15,9 +15,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_TOML = ROOT / "horizon-modpack.toml"
-OUT_HPACK = ROOT / "dist" / "skyforge_horizon-1.0.0.hpack"
+OUT_HPACK = ROOT / "dist" / "skyforge_horizon-0.1.0-alpha.hpack"
 
-# Curated, live-tested 71-mod pure-WASM Skyblock pack (60 server/both + 11 client-only)
+# Curated, live-tested 70-mod pure-WASM Skyblock pack (60 server/both + 10 client-only)
+# Excludes inventory_hud_next (optional add-on; 3x9 overlay can clutter hotbar) and
+# essence_crops (pending upstream 26.4.1 SDK rebuild).
 PACK_MODS = [
     # --- First-party Skyblock Core (20 mods) ---
     "skyblock_islands",
@@ -87,7 +89,6 @@ PACK_MODS = [
     # --- Client-Only QoL & Visuals (skip on dedicated server) ---
     "appleskin_plus",
     "ench_desc",
-    "inventory_hud_next",
     "item_scroller",
     "particlerain",
     "pickupnotifier_port",
@@ -102,7 +103,6 @@ PACK_MODS = [
 CLIENT_ONLY_MODS = {
     "appleskin_plus",
     "ench_desc",
-    "inventory_hud_next",
     "item_scroller",
     "particlerain",
     "pickupnotifier_port",
@@ -114,20 +114,20 @@ CLIENT_ONLY_MODS = {
 }
 
 LOCAL_OVERRIDES = {
-    "progression_book": (
+    "skyblock_islands": (
         "0.2.0",
-        "fa2ffd8878b0e0dc9adf8abac8ed8a0f25c9b44241832677626c16f79029f006",
-        "pending PR (0.2.0 dynamic 512-quest book)",
+        "3dd14cff32adaf45eb642f9339d4a8909816b987f3fd086dfa2b5cef4673bf77",
+        "open PR #4489 (Skyblock (Void) world preset)",
     ),
-    "chance_cubes": (
-        "0.1.0",
-        "34e13e15cada417e5fc36467074281f25401e7fe2ffb744a0e0bb271ea9e7727",
-        "open PR #4472",
+    "mob_grinding_utils": (
+        "0.1.1",
+        "863134a75f9d79c764c72cb4b389eec085274ff31d9689003623af06a5d41a90",
+        "open PR #4490 (3D wall-mounted XP Tap)",
     ),
-    "hostile_neural_networks": (
-        "0.1.0",
-        "8f33c2bd90044c40bf7f71da91b4c25d7d26e11565ffc6cabf32943a9ea51d2a",
-        "open PR #4473",
+    "progression_book": (
+        "0.2.1",
+        "79086f7d174a93d2b4c77def841564426d92ec4056f2dac03eb4f89fbe8ff371",
+        "open PR #4491 (16x16 required item icons & JEI tooltips)",
     ),
 }
 
@@ -144,8 +144,8 @@ def main():
         "format = 1",
         'id = "skyforge_horizon"',
         'name = "SkyForge: Horizon"',
-        'version = "1.0.0"',
-        'description = "A live-tested 71-mod pure-WASM Skyblock modpack with 256 quests across 8 chapters, custom LootBags tables, Sky Orchards, Ex Deorum, AE2, Energized Power, HNN, Compact Machines, Extended Crafting, and team-synced Prestige. Inspired by SkyFactory 4 by DarkPacks."',
+        'version = "0.1.0-alpha"',
+        'description = "Early Alpha — a live-tested 70-mod pure-WASM Skyblock modpack with 256 quests across 8 chapters, custom LootBags tables, Skyblock (Void) world preset, Sky Orchards, Ex Deorum, AE2, Energized Power, HNN, Compact Machines, Extended Crafting, and team-synced Prestige. Inspired by SkyFactory 4 by DarkPacks."',
         'authors = ["Simopich"]',
         'game = "26.4.1"',
         "",
