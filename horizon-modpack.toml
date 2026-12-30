@@ -1,0 +1,580 @@
+format = 1
+id = "skyforge_horizon"
+name = "SkyForge: Horizon"
+version = "1.0.0"
+description = "A full 95-mod WebAssembly Skyblock modpack with 256 quests across 8 chapters, Sky Orchards, Ex Deorum, AE2, Energized Power, HNN, Compact Machines, Transmuta, Extended Crafting, and team-synced Prestige. Inspired by SkyFactory 4 by DarkPacks."
+authors = ["Simopich"]
+game = "26.4.1"
+
+[[mods]]
+id = "skyblock_islands"
+version = "0.1.0"
+sha256 = "91dd8be660c0e20187a9e66873d2533e19fe51a4775833536c4ba5ec86fba34a"
+on = true
+
+[[mods]]
+id = "forgiving_void"
+version = "0.1.0"
+sha256 = "b4c382f0c1fd2c09a311e866b05361cc47e7127cfb0c26712ed97db60b7a7418"
+on = true
+
+[[mods]]
+id = "twerking"
+version = "0.1.0"
+sha256 = "a9118ed07a6b132bd868ac0feea077ff2ff2fd19a54f709fde5e631b7191984c"
+on = true
+
+[[mods]]
+id = "fast_leaf_decay"
+version = "0.1.0"
+sha256 = "91c2f110f7009ed9697ef93face22d96843839a232be289d8495eaec03f90e89"
+on = true
+
+[[mods]]
+id = "sky_orchards"
+version = "0.1.0"
+sha256 = "06a9bc2895451f9382b02288123f27ca91d9d634aa5a5cd8a9cc02d341f57cab"
+on = true
+
+[[mods]]
+id = "botanypots_wasm"
+version = "0.2.9"
+sha256 = "0c686a4b0c8198d509c0145a64a393959ad9f3b28b3923e74f2415ae48398206"
+on = true
+
+[[mods]]
+id = "exdeorum"
+version = "0.2.2"
+sha256 = "93c58ea0ea344b371f7625a12b838ae80fc2f56e583ca30184f798a0ae0e0d1c"
+on = true
+
+[[mods]]
+id = "cobblegen"
+version = "0.1.0"
+sha256 = "26d75f784af91300ac2d7d5cc18c4a11eb74ab2b218d214820f5cadbf88d0b92"
+on = true
+
+[[mods]]
+id = "snad"
+version = "0.1.0"
+sha256 = "c98c4cc1e8f3ed26f041cfba1e3f7cdaf5798e5cf6bb1dff3780b0d0f2ccf933"
+on = true
+
+[[mods]]
+id = "simple_drawers"
+version = "0.1.1"
+sha256 = "b386fa1454ce1c03b9bbea1b54e85d8a4a844e8e9c69bbec1a98987c0e0b86b2"
+on = true
+
+[[mods]]
+id = "trashcans"
+version = "0.1.0"
+sha256 = "549fb6c3e18b0dd6cc5a9da29d87ef5dab9bf08db8f34755665cedbeeaa89b9a"
+on = true
+
+[[mods]]
+id = "mob_grinding_utils"
+version = "0.1.0"
+sha256 = "e021bee0081097e881f870c16f218656210853658eef27f3272648da0f44b799"
+on = true
+
+[[mods]]
+id = "lootbags"
+version = "0.1.1"
+sha256 = "d32763e3427b59f2b8254a230aae0c76e9ab99143d4264f5ed13a2bb4cf091a2"
+on = true
+
+[[mods]]
+id = "torchmaster_wasm"
+version = "0.1.0"
+sha256 = "891c690110069dc846be2021b589409747e2df68b506c0443ada130055729711"
+on = true
+
+[[mods]]
+id = "elevator"
+version = "0.1.0"
+sha256 = "6f4b102f2ceece76d7d16f1f3c41f6c9ad82b6136288ae22b3774364c3f65a4e"
+on = true
+
+[[mods]]
+id = "sky_gadgets"
+version = "0.1.0"
+sha256 = "b3c7d78b49cbe4441e2c8e85f6ff086e1abb00702250d6386f13c9fbb6d2cb33"
+on = true
+
+# NOTE: pending PR (0.2.0 dynamic 512-quest book)
+[[mods]]
+id = "progression_book"
+version = "0.2.0"
+sha256 = "fa2ffd8878b0e0dc9adf8abac8ed8a0f25c9b44241832677626c16f79029f006"
+on = true
+
+[[mods]]
+id = "compact_machines"
+version = "0.2.0"
+sha256 = "1540f4a5307cde88126d398727ee274bd511b05372134c1392f621a9db3966e1"
+on = true
+
+# NOTE: open PR #4472
+[[mods]]
+id = "chance_cubes"
+version = "0.1.0"
+sha256 = "34e13e15cada417e5fc36467074281f25401e7fe2ffb744a0e0bb271ea9e7727"
+on = true
+
+# NOTE: open PR #4473
+[[mods]]
+id = "hostile_neural_networks"
+version = "0.1.0"
+sha256 = "8f33c2bd90044c40bf7f71da91b4c25d7d26e11565ffc6cabf32943a9ea51d2a"
+on = true
+
+[[mods]]
+id = "ae2_horizon"
+version = "0.8.7-preview.14"
+sha256 = "7986c508ca10bf71f4c48edff824d09106c39a4860187334d4adca646f07ac48"
+on = true
+
+[[mods]]
+id = "metaae2"
+version = "1.0.2"
+sha256 = "e81babde08207bf80d4bd4c40d202435fd38f765f4c916d0bcb1ff9e72db004c"
+on = true
+
+[[mods]]
+id = "energizedpower"
+version = "0.3.1"
+sha256 = "92c015a8fa67ec33ab0e06a37cf7bede5108cb71f59a2721b42b3737ebaca3b1"
+on = true
+
+[[mods]]
+id = "metapower"
+version = "1.0.1"
+sha256 = "0a6c4bf133d9dc38771f9554175ccd5b32a17e357ad23e5170e0fbaaa5937ff3"
+on = true
+
+[[mods]]
+id = "extendedcrafting"
+version = "0.1.2"
+sha256 = "2196b40c35e3f1a150297b06c74a6d4a1eb437c7bfd0634fe928cceba69bf45c"
+on = true
+
+[[mods]]
+id = "infinity_nexus_core"
+version = "1.0.2"
+sha256 = "015f388ae694bba7ca30123d6a6e6a059b5ec66462af0b53877322ab273f8a3f"
+on = true
+
+[[mods]]
+id = "infinity_nexus_cables"
+version = "1.0.2"
+sha256 = "f4def2ba70a93df90337a73c5bfdc65524c5b24d45e76999ce9f87a694506a24"
+on = true
+
+[[mods]]
+id = "infinity_nexus_miner"
+version = "1.0.3"
+sha256 = "f274f6c20129a7b8d9b1377a42be75827c8b4654420014ff9bf9576d78c5f7db"
+on = true
+
+[[mods]]
+id = "metamachines"
+version = "1.0.0"
+sha256 = "f3c0b93f37a5f8b22e426074ff3876e82d204bc535792487617048f35251cc2a"
+on = true
+
+[[mods]]
+id = "metabees"
+version = "1.0.0"
+sha256 = "bcaeee7642847b7fbd275daf2149570e451f999bc14b40b728467367fbdb048c"
+on = true
+
+[[mods]]
+id = "metaseeds"
+version = "1.0.0"
+sha256 = "40647360311b20e1792ecf3695a008b25a5ba6cd49fb71f6c9998bd98c1cbd87"
+on = true
+
+[[mods]]
+id = "metamobs"
+version = "1.0.0"
+sha256 = "9e48b3ffcd657e80a201c1d20048774e2194c2d3b7cdbcad4629dbe9e632160c"
+on = true
+
+[[mods]]
+id = "transmuta"
+version = "1.2.0"
+sha256 = "dd3f2cdf0783b86d738abb07c7db458f900ccbe13116f1f8e6d08ef47b43838d"
+on = true
+
+[[mods]]
+id = "iron_chests_next"
+version = "1.0.1"
+sha256 = "4f5c4931c213a9341916e37880ba007b8fc2e56da10c1506efc744ffee61af81"
+on = true
+
+[[mods]]
+id = "compact_blocks"
+version = "0.1.1"
+sha256 = "bb83719b3042bf5857f1305584a86d9e85b3fb3fd7394df30dadd41946cd4382"
+on = true
+
+[[mods]]
+id = "apotheosis"
+version = "1.0.1"
+sha256 = "0170b864eee7f5718892a993f573bd11be09f1f03e9d4d664a560bc375567d4d"
+on = true
+
+[[mods]]
+id = "metaapotheosis"
+version = "1.0.0"
+sha256 = "55fabf608bedfa547986414388ff22c2ce099ce377ae73d4d7bdb6fb3b17e7cd"
+on = true
+
+[[mods]]
+id = "metagear"
+version = "1.1.0"
+sha256 = "b3616692856be2a5cfbaaa489d39abc67de058d832b09c2984c0f8d12729685d"
+on = true
+
+[[mods]]
+id = "villagers_in_a_box"
+version = "0.20.4"
+sha256 = "22c2dd98d7a2a5db9a76c11c4e83d58e6ba8cc032e9e6d76f1f09dbddadeef1d"
+on = true
+
+[[mods]]
+id = "grappling_hooks"
+version = "1.0.0"
+sha256 = "3c7513f77d4e5d42269134bf4ac35ebd2b3fcf77a4df3dfabef9a320700db4ef"
+on = true
+
+[[mods]]
+id = "trinketlantern"
+version = "1.0.1-horizon.3"
+sha256 = "70300534395e401c231135e5cb52defed042ae619cb7cf3586d5b257b4528390"
+on = true
+
+[[mods]]
+id = "projectmach"
+version = "1.1.11"
+sha256 = "847044e30fe865b1ed5c6ecdd9fd422cf0978c2d1778141aa91c4cab5ee89efa"
+on = true
+
+[[mods]]
+id = "armored_elytra"
+version = "0.3.1"
+sha256 = "b9408a8015d032773713231bdf1b3f3a8ea5129f75e965193865b96d00fcedef"
+on = true
+
+[[mods]]
+id = "jei_horizon"
+version = "0.5.0"
+sha256 = "588612bdddc31559874a7185d1e8307321382437adbe104dd18fa4c557dd306b"
+on = true
+
+[[mods]]
+id = "gearbox_waila"
+version = "0.1.2"
+sha256 = "ad998b0afea03431dbd790be7f36f410114f1e8811b587e3cd27ab7afc790c17"
+on = true
+
+[[mods]]
+id = "gearbox_veinminer"
+version = "0.1.3"
+sha256 = "6619fa7613007da607122558f39213d3beafcf6e03a75167bbdbb5bba925c132"
+on = true
+
+[[mods]]
+id = "appleskin_plus"
+version = "2.0.4"
+sha256 = "e97c480583681d9f9b0269be6ac7242bd1704801f4513be00e50dbc65f5de918"
+on = true
+
+[[mods]]
+id = "shulkerboxtooltip_hzn"
+version = "1.0.6"
+sha256 = "c34bf72c2e7fb291491960ece79f95c2924c7a2ea099a6e92ebf889df1182b2b"
+on = true
+
+[[mods]]
+id = "chunkmap"
+version = "0.3.0"
+sha256 = "6742347f25ee2a6e34dfbfc1f8c9b1054f675a56ebc1a969ffad61fd52f4b4f0"
+on = true
+
+[[mods]]
+id = "autopickup"
+version = "1.4.21"
+sha256 = "05df5ef81c3aff19d1bd02b67e24c666417906d922cf041edd501c3be963f872"
+on = true
+
+[[mods]]
+id = "ench_desc"
+version = "1.0.8"
+sha256 = "cc9914224c985c5072248c37aa990cc21bbdafe0ec5c8e84facfeb12863db29b"
+on = true
+
+[[mods]]
+id = "inventory_hud_next"
+version = "1.0.1"
+sha256 = "4c5a75585ad087f6369249aa89e369ada2d8e3396d29b0cb3b0fb12c041cf71d"
+on = true
+
+[[mods]]
+id = "dmyxs_mob_health_bars"
+version = "0.7.1"
+sha256 = "6ed3edafa41cdde913342e08ae94083b16583f401bd0463ba60c752a4453e83f"
+on = true
+
+[[mods]]
+id = "betterpingdisplay"
+version = "1.0.5"
+sha256 = "6c4499e4ed514fef0ee8c986dc03b336990c67fcf460b7b7537b1dd2654d6150"
+on = true
+
+[[mods]]
+id = "rarity_tooltips"
+version = "1.0.0"
+sha256 = "bac5b06284b730f3a242ef8c6677fcf2ea88f30c5b22f1a4104ede13b995dee9"
+on = true
+
+[[mods]]
+id = "realistic_drops"
+version = "1.0.0"
+sha256 = "b0b1c96c223c2fab8854ccc486e485c11ca2549938e8b8ed7b0dbaefff9cbdd1"
+on = true
+
+[[mods]]
+id = "loot_beams_glow"
+version = "1.0.0"
+sha256 = "d78f0246e393704016fdb9c6a3cf600312db4314b2e76713457a8c1351b8be84"
+on = true
+
+[[mods]]
+id = "advancement_banners"
+version = "1.0.0"
+sha256 = "b246146a18597c1571695dc6e6b73577f516dc3ad42a86309b900315e149a8d4"
+on = true
+
+[[mods]]
+id = "totemcounter"
+version = "1.2.1"
+sha256 = "44739021d4078f596a0a582a14edccce4cd224280a996935b5d726ef1a6365e6"
+on = true
+
+[[mods]]
+id = "zoom"
+version = "3.1.0"
+sha256 = "25dc3941c5e3b4c4649ae823732d5b8fbb7958e99e7de8c9cb0035d53e1a5b2a"
+on = true
+
+[[mods]]
+id = "snaplook"
+version = "0.1.3"
+sha256 = "40eb6e0f525a3f3421f547b985547757690b81d16e2c7ff28935d4c1715d1889"
+on = true
+
+[[mods]]
+id = "rustmotes"
+version = "0.1.2"
+sha256 = "9db0d6bdd0a44c7d144e816a49230d09aa3c0a01a6183396acdfc5cdb041b73c"
+on = true
+
+[[mods]]
+id = "ends_delight"
+version = "2.5-horizon.5"
+sha256 = "04cc4b6ef7b6a86da5508c9b80d0be0bec5e4ee4b7641ed4f801ef0d7e20daf8"
+on = true
+
+[[mods]]
+id = "nethersdelight"
+version = "4.1.1-horizon.5"
+sha256 = "48c5e628046e2e7cd805c4697bd581e42f1b440a4dd32211dbd950e6143491cc"
+on = true
+
+[[mods]]
+id = "oceansdelight"
+version = "1.0.2-horizon.4"
+sha256 = "e4f612894742bb3a501400360d0575b32dd3419d3fe0129b169cfb372f48f4e7"
+on = true
+
+[[mods]]
+id = "betterstrongholds"
+version = "0.2.6"
+sha256 = "4de527d4dfa7a8f4adc6d5c6389b05c3825d3a25fc3af8ae2adc53e7a4880ffb"
+on = true
+
+[[mods]]
+id = "vastores"
+version = "0.4.1"
+sha256 = "d50a6839ce8f52d0961ba5887431e194a6f7e9756c7958562e2e6d615af36af4"
+on = true
+
+[[mods]]
+id = "vastunify"
+version = "0.1.0"
+sha256 = "ddd150ec10aacc2b07fc2230056f187999cccf30dcdd746accaf018afce6c411"
+on = true
+
+[[mods]]
+id = "vastdepths"
+version = "0.4.2"
+sha256 = "295bdcfe744f61acbabcdae483f4faa9dab7115b3f8f19f04bba00f740ce0d02"
+on = true
+
+[[mods]]
+id = "vastcompressed"
+version = "0.1.1"
+sha256 = "827bacfddf297e32480eb5fce18904dc1724b4470debf5f667f0b6ad67c15cdf"
+on = true
+
+[[mods]]
+id = "vaststar"
+version = "0.1.1"
+sha256 = "65fad9ffe488b425dd5ee1ac02c86e5edafb784a57ca2b3fa5f396ae178b6c7c"
+on = true
+
+[[mods]]
+id = "silentgems"
+version = "5.2.0"
+sha256 = "cd47ec932c984e81ce5b9450a65eeec8ac3b3c48206cc468a63d9979eee0343b"
+on = true
+
+[[mods]]
+id = "essence_crops"
+version = "8.0.30"
+sha256 = "447684ee41acfe3f9f2551dcd3e1c4ae588dd7786068b0d674276f1bfefb6df3"
+on = true
+
+[[mods]]
+id = "agritechtwo"
+version = "4.0.0"
+sha256 = "81fa08bc849b1710987c07633eaa1e05d0ec9e86d110ca7b9cad06af80078375"
+on = true
+
+[[mods]]
+id = "cratedelight"
+version = "26.7.1-horizon.3"
+sha256 = "1c4089becedfde7fc6bd3123c1f00deef25c622f87c3ce5e90c5638c502f9160"
+on = true
+
+[[mods]]
+id = "flesh_to_leather"
+version = "1.0.0"
+sha256 = "2caac39306a051b53ae489137fa2a3a204fc8f156860fcbc4568275392a7e5c6"
+on = true
+
+[[mods]]
+id = "netherstarrecipe"
+version = "1.0.0"
+sha256 = "8ce5770dc39156b64f872938e810e6cc037b8d711a82374eaf4e228adda9b266"
+on = true
+
+[[mods]]
+id = "silk_spawners"
+version = "1.3.0"
+sha256 = "8e5299ed7459298290303d44cb5f45407f21c0e7fd995a8980457468c55b6f82"
+on = true
+
+[[mods]]
+id = "salvage"
+version = "1.2.0"
+sha256 = "6aa95ed89c3e23f20c47a87543eafa123b96bc3e1c3f231e6fc72359c26726f6"
+on = true
+
+[[mods]]
+id = "clumps"
+version = "26.3.2"
+sha256 = "43af825f42673998c648483b5d8b74984f60c7f0b84f4df23b332aafe09f7929"
+on = true
+
+[[mods]]
+id = "right_click_crops"
+version = "2.0.1"
+sha256 = "e6b741f6d45f0d498eaf8fddbef5a517955befbedacca0093a4a5b3e64d8b1a1"
+on = true
+
+[[mods]]
+id = "item_scroller"
+version = "0.5.1"
+sha256 = "997fbf4f3165ff218d791ff7f6fa9821e51d7aa98e668c2e54b28cb89908facb"
+on = true
+
+[[mods]]
+id = "smooth_swapping"
+version = "1.0.0"
+sha256 = "d8ca245a9d4eacd41bd8fd8a359dcd6c4304e33ac94ca7fb8c0e4fd8563cc503"
+on = true
+
+[[mods]]
+id = "pickupnotifier_port"
+version = "0.1.1"
+sha256 = "f523b5d713149ba8e3802091ab5ab8f1ec4a7c79a66e1c19c6bdd058c366e8dc"
+on = true
+
+[[mods]]
+id = "particlerain"
+version = "0.1.0"
+sha256 = "0945b7fe2052524356a34a4599bdbaa696d0958c9c241802a6d1398678708a9c"
+on = true
+
+[[mods]]
+id = "simplylight"
+version = "0.2.3"
+sha256 = "c86a2de6af650d1a1cabf17ace2e27bc697247938717561067b8e1bef4de43a2"
+on = true
+
+[[mods]]
+id = "additional_lights"
+version = "3.1.5"
+sha256 = "8183fb780b7f2ce953fcdd653eb254e2410b35af2d04272441a0afd871f27df4"
+on = true
+
+[[mods]]
+id = "factory_blocks"
+version = "1.4.2"
+sha256 = "520ad2ca64d2d4a0711a56f538074be64ab9a19337dae018bfee625e8672e43b"
+on = true
+
+[[mods]]
+id = "xtonesreworked"
+version = "1.1.1-1.21.1"
+sha256 = "5952a00793cfc9b1eb999569a3e69be7a5a1cd4e1fb6e4453e3c06ed1198ea00"
+on = true
+
+[[mods]]
+id = "mcwdoors"
+version = "0.1.0"
+sha256 = "c700189996a89e80e350c0c143fa808e8b63fc6f4fa6da5828c7e493e3222142"
+on = true
+
+[[mods]]
+id = "mcwfences"
+version = "1.0.1"
+sha256 = "2613024a492f3a566eedd94c5218876271ded4506871e97a5f4474cf7932ee4b"
+on = true
+
+[[mods]]
+id = "mcwpaths"
+version = "0.1.0"
+sha256 = "9f4800ee7ed2be45446afc477fcb83b6d8f250b991897d502314e1ed465eefa0"
+on = true
+
+[[mods]]
+id = "mcwtrpdoors"
+version = "1.1.5"
+sha256 = "c75926e47c2649be36cc86880ac3e09a40035b5134ae96dfb4403be3c2d95905"
+on = true
+
+[[mods]]
+id = "betterfortresses"
+version = "0.2.4"
+sha256 = "3c10a6d2063f91ef210902e86ea910d27a8fb5780d707044dfb2e16f41c1daee"
+on = true
+
+[[mods]]
+id = "betterendisland"
+version = "0.2.2"
+sha256 = "331373a2b0517c0b78c47f7cfe7cd5093f63db2c5ed1aa778428fe54ab38a054"
+on = true
