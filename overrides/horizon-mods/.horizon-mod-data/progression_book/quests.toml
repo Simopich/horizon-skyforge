@@ -92,7 +92,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:oak_log", "minecraft:spruce_log", "minecraft:birch_log"]
 goal_count = 8
 rewards = ["minecraft:oak_sapling*2", "minecraft:apple*1"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 1
@@ -110,7 +110,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:crafting_table"]
 goal_count = 1
 rewards = ["minecraft:oak_planks*8", "minecraft:stick*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 2
@@ -128,7 +128,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:oak_sapling"]
 goal_count = 8
 rewards = ["minecraft:bone_meal*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 3
@@ -146,7 +146,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:oak_slab", "minecraft:spruce_slab", "minecraft:birch_slab"]
 goal_count = 64
 rewards = ["minecraft:oak_slab*16"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 4
@@ -164,7 +164,7 @@ goal_type = "any_item"
 goal_items = ["building_wands:wooden_wand"]
 goal_count = 1
 rewards = ["minecraft:oak_slab*16"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 5
@@ -182,7 +182,7 @@ goal_type = "any_item"
 goal_items = ["exdeorum:crook"]
 goal_count = 1
 rewards = ["minecraft:oak_sapling*2"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 6
@@ -200,7 +200,7 @@ goal_type = "any_item"
 goal_items = ["exdeorum:silkworm"]
 goal_count = 1
 rewards = ["exdeorum:cooked_silkworm*2"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 7
@@ -218,7 +218,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:string"]
 goal_count = 24
 rewards = ["minecraft:string*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 8
@@ -236,7 +236,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:white_bed", "minecraft:red_bed"]
 goal_count = 1
 rewards = ["minecraft:torch*8"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 9
@@ -254,7 +254,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:dirt_acorn"]
 goal_count = 8
 rewards = ["sky_orchards:dirt_resin*2"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 10
@@ -272,7 +272,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:dirt_sapling"]
 goal_count = 1
 rewards = ["sky_orchards:dirt_acorn*2"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 11
@@ -290,7 +290,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:dirt"]
 goal_count = 32
 rewards = ["minecraft:bone_meal*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 12
@@ -308,7 +308,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:dirt_resin"]
 goal_count = 12
 rewards = ["minecraft:dirt*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 13
@@ -326,7 +326,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:dirt_amber"]
 goal_count = 1
 rewards = ["minecraft:dirt*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 14
@@ -344,7 +344,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:petrified_sapling"]
 goal_count = 1
 rewards = ["exdeorum:stone_pebble*8"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 15
@@ -362,7 +362,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:petrified_amber"]
 goal_count = 1
 rewards = ["minecraft:cobblestone*8"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 16
@@ -380,7 +380,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:cobblestone"]
 goal_count = 64
 rewards = ["minecraft:stone_pickaxe*1", "minecraft:torch*8"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 17
@@ -398,7 +398,7 @@ goal_type = "any_item"
 goal_items = ["building_wands:stone_wand"]
 goal_count = 1
 rewards = ["minecraft:cobblestone*32"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 18
@@ -416,7 +416,7 @@ goal_type = "any_item"
 goal_items = ["exdeorum:bone_crook"]
 goal_count = 1
 rewards = ["minecraft:bone*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 19
@@ -434,7 +434,7 @@ goal_type = "any_item"
 goal_items = ["cobblegen:tier_1"]
 goal_count = 1
 rewards = ["minecraft:cobblestone*32", "minecraft:chest*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 20
@@ -452,7 +452,7 @@ goal_type = "any_item"
 goal_items = ["exdeorum:stone_hammer"]
 goal_count = 1
 rewards = ["exdeorum:dust*8"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 21
@@ -470,7 +470,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:gravel"]
 goal_count = 32
 rewards = ["minecraft:flint*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 22
@@ -488,7 +488,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:sand"]
 goal_count = 32
 rewards = ["minecraft:glass*8"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 23
@@ -506,7 +506,7 @@ goal_type = "any_item"
 goal_items = ["exdeorum:dust"]
 goal_count = 32
 rewards = ["minecraft:bone_meal*8"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 24
@@ -524,7 +524,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:clay_sapling"]
 goal_count = 1
 rewards = ["minecraft:clay_ball*8"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 25
@@ -542,7 +542,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:clay_amber"]
 goal_count = 1
 rewards = ["minecraft:clay*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 26
@@ -560,7 +560,7 @@ goal_type = "any_item"
 goal_items = ["exdeorum:porcelain_clay_ball"]
 goal_count = 16
 rewards = ["exdeorum:porcelain_clay_ball*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 27
@@ -578,7 +578,7 @@ goal_type = "any_item"
 goal_items = ["exdeorum:porcelain_bucket"]
 goal_count = 1
 rewards = ["exdeorum:unfired_porcelain_bucket*2"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 28
@@ -596,7 +596,7 @@ goal_type = "any_item"
 goal_items = ["exdeorum:oak_barrel"]
 goal_count = 1
 rewards = ["minecraft:water_bucket*1"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 29
@@ -614,7 +614,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:water_bucket", "exdeorum:porcelain_water_bucket"]
 goal_count = 1
 rewards = ["minecraft:ice*2"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 30
@@ -632,7 +632,7 @@ goal_type = "any_item"
 goal_items = ["exdeorum:porcelain_crucible"]
 goal_count = 1
 rewards = ["minecraft:coal*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 31
@@ -650,7 +650,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:lava_bucket", "exdeorum:porcelain_lava_bucket"]
 goal_count = 1
 rewards = ["minecraft:cobblestone*32"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 32
@@ -668,7 +668,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:gravel_sapling"]
 goal_count = 1
 rewards = ["minecraft:gravel*16"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 33
@@ -686,7 +686,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:sand_sapling"]
 goal_count = 1
 rewards = ["minecraft:sand*16"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 34
@@ -704,7 +704,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:coal_sapling"]
 goal_count = 1
 rewards = ["minecraft:coal*16"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 35
@@ -722,7 +722,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:coal_amber"]
 goal_count = 1
 rewards = ["minecraft:coal_block*2"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 36
@@ -740,7 +740,7 @@ goal_type = "any_item"
 goal_items = ["exdeorum:oak_sieve"]
 goal_count = 1
 rewards = ["exdeorum:string_mesh*1", "minecraft:gravel*16"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 37
@@ -758,7 +758,7 @@ goal_type = "any_item"
 goal_items = ["exdeorum:flint_mesh"]
 goal_count = 1
 rewards = ["minecraft:gravel*32"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 38
@@ -776,7 +776,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:copper_sapling"]
 goal_count = 1
 rewards = ["minecraft:raw_copper*8"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 39
@@ -794,7 +794,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:iron_sapling"]
 goal_count = 1
 rewards = ["minecraft:raw_iron*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 40
@@ -812,7 +812,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:iron_amber"]
 goal_count = 1
 rewards = ["minecraft:iron_ingot*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 41
@@ -830,7 +830,7 @@ goal_type = "any_item"
 goal_items = ["building_wands:iron_wand"]
 goal_count = 1
 rewards = ["minecraft:iron_ingot*4"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 42
@@ -848,7 +848,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:bucket"]
 goal_count = 1
 rewards = ["minecraft:iron_ingot*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 43
@@ -866,7 +866,7 @@ goal_type = "any_item"
 goal_items = ["exdeorum:witch_water_bucket", "exdeorum:porcelain_witch_water_bucket"]
 goal_count = 1
 rewards = ["minecraft:soul_sand*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 44
@@ -884,7 +884,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:gold_sapling"]
 goal_count = 1
 rewards = ["minecraft:gold_ingot*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 45
@@ -902,7 +902,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:obsidian"]
 goal_count = 8
 rewards = ["minecraft:flint_and_steel*1", "minecraft:obsidian*4"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 46
@@ -920,7 +920,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:diamond", "sky_orchards:diamond_sapling"]
 goal_count = 1
 rewards = ["minecraft:diamond*4", "lootbags:rare_bag*1"]
-prestige_points = 5
+prestige_points = 3
 
 [[quest]]
 id = 47
@@ -938,7 +938,7 @@ goal_type = "any_item"
 goal_items = ["botanypots:terracotta_botany_pot"]
 goal_count = 1
 rewards = ["minecraft:dirt*8", "minecraft:terracotta*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 48
@@ -956,7 +956,7 @@ goal_type = "any_item"
 goal_items = ["botanypots:terracotta_hopper_botany_pot"]
 goal_count = 1
 rewards = ["minecraft:hopper*2", "minecraft:chest*2"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 49
@@ -974,7 +974,7 @@ goal_type = "any_item"
 goal_items = ["botanypots:terracotta_waxed_botany_pot"]
 goal_count = 1
 rewards = ["minecraft:honeycomb*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 50
@@ -992,7 +992,7 @@ goal_type = "any_item"
 goal_items = ["botanypots:black_concrete_hopper_botany_pot", "botanypots:blue_concrete_hopper_botany_pot"]
 goal_count = 1
 rewards = ["botanypots:terracotta_hopper_botany_pot*2"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 51
@@ -1010,7 +1010,7 @@ goal_type = "any_item"
 goal_items = ["botanypots:black_glazed_terracotta_botany_pot", "botanypots:terracotta_hopper_botany_pot"]
 goal_count = 1
 rewards = ["minecraft:bone_meal*16"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 52
@@ -1028,7 +1028,7 @@ goal_type = "any_item"
 goal_items = ["botanypots:black_glazed_terracotta_hopper_botany_pot", "botanypots:blue_glazed_terracotta_hopper_botany_pot"]
 goal_count = 1
 rewards = ["minecraft:wheat_seeds*16"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 53
@@ -1046,7 +1046,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:gold_amber"]
 goal_count = 1
 rewards = ["minecraft:gold_ingot*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 54
@@ -1064,7 +1064,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:copper_amber"]
 goal_count = 1
 rewards = ["minecraft:copper_ingot*16"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 55
@@ -1082,7 +1082,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:diamond_amber"]
 goal_count = 1
 rewards = ["minecraft:diamond*4", "lootbags:uncommon_bag*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 56
@@ -1100,7 +1100,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:wheat"]
 goal_count = 32
 rewards = ["minecraft:bread*8"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 57
@@ -1118,7 +1118,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:carrot", "minecraft:potato"]
 goal_count = 32
 rewards = ["minecraft:golden_carrot*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 58
@@ -1136,7 +1136,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:sugar_cane"]
 goal_count = 32
 rewards = ["minecraft:paper*16"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 59
@@ -1154,7 +1154,7 @@ goal_type = "any_item"
 goal_items = ["snad:snad"]
 goal_count = 2
 rewards = ["snad:red_snad*2", "minecraft:cactus*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 60
@@ -1172,7 +1172,7 @@ goal_type = "any_item"
 goal_items = ["snad:red_snad"]
 goal_count = 2
 rewards = ["minecraft:sugar_cane*16"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 61
@@ -1190,7 +1190,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:melon_slice", "minecraft:pumpkin"]
 goal_count = 32
 rewards = ["minecraft:pumpkin_pie*8"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 62
@@ -1208,7 +1208,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:bone_meal"]
 goal_count = 64
 rewards = ["minecraft:bone_block*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 63
@@ -1226,7 +1226,7 @@ goal_type = "any_item"
 goal_items = ["mob_grinding_utils:dreadful_dirt"]
 goal_count = 9
 rewards = ["mob_grinding_utils:tinted_glass*16"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 64
@@ -1244,7 +1244,7 @@ goal_type = "any_item"
 goal_items = ["mob_grinding_utils:tinted_glass"]
 goal_count = 32
 rewards = ["mob_grinding_utils:tinted_glass*16"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 65
@@ -1262,7 +1262,7 @@ goal_type = "any_item"
 goal_items = ["mob_grinding_utils:mob_fan"]
 goal_count = 1
 rewards = ["minecraft:redstone*8", "minecraft:iron_ingot*4"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 66
@@ -1280,7 +1280,7 @@ goal_type = "any_item"
 goal_items = ["mob_grinding_utils:mob_masher"]
 goal_count = 1
 rewards = ["minecraft:iron_ingot*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 67
@@ -1298,7 +1298,7 @@ goal_type = "any_item"
 goal_items = ["mob_grinding_utils:absorption_hopper"]
 goal_count = 1
 rewards = ["mob_grinding_utils:xp_tank*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 68
@@ -1316,7 +1316,7 @@ goal_type = "any_item"
 goal_items = ["mob_grinding_utils:xp_tank"]
 goal_count = 1
 rewards = ["minecraft:experience_bottle*16"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 69
@@ -1334,7 +1334,7 @@ goal_type = "any_item"
 goal_items = ["mob_grinding_utils:xp_tap"]
 goal_count = 1
 rewards = ["minecraft:experience_bottle*16"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 70
@@ -1352,7 +1352,7 @@ goal_type = "any_item"
 goal_items = ["metaseeds:essence_1"]
 goal_count = 4
 rewards = ["metaseeds:essence_1*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 71
@@ -1370,7 +1370,7 @@ goal_type = "any_item"
 goal_items = ["metaseeds:clay_seeds", "metaseeds:coal_seeds"]
 goal_count = 1
 rewards = ["minecraft:coal*16"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 72
@@ -1388,7 +1388,7 @@ goal_type = "any_item"
 goal_items = ["metaseeds:copper_seeds"]
 goal_count = 1
 rewards = ["minecraft:copper_ingot*16"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 73
@@ -1406,7 +1406,7 @@ goal_type = "any_item"
 goal_items = ["metaseeds:certus_seeds"]
 goal_count = 1
 rewards = ["ae2:certus_quartz_crystal*16"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 74
@@ -1424,7 +1424,7 @@ goal_type = "any_item"
 goal_items = ["metaseeds:diamond_seeds"]
 goal_count = 1
 rewards = ["minecraft:diamond*4"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 75
@@ -1442,7 +1442,7 @@ goal_type = "any_item"
 goal_items = ["metaseeds:emerald_seeds", "metaseeds:ender_seeds"]
 goal_count = 1
 rewards = ["minecraft:ender_pearl*8"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 76
@@ -1459,7 +1459,7 @@ task_label = "Complete 50 total quests"
 goal_type = "completed_quests"
 goal_required = 50
 rewards = ["lootbags:epic_bag*1", "minecraft:golden_apple*4"]
-prestige_points = 5
+prestige_points = 3
 
 [[quest]]
 id = 77
@@ -1477,7 +1477,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:chest"]
 goal_count = 4
 rewards = ["minecraft:oak_planks*32"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 78
@@ -1495,7 +1495,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:barrel"]
 goal_count = 4
 rewards = ["minecraft:iron_ingot*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 79
@@ -1513,7 +1513,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:hopper"]
 goal_count = 4
 rewards = ["minecraft:iron_ingot*8"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 80
@@ -1531,7 +1531,7 @@ goal_type = "any_item"
 goal_items = ["iron_chests_next:chest_7_dirt"]
 goal_count = 1
 rewards = ["minecraft:dirt*64"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 81
@@ -1549,7 +1549,7 @@ goal_type = "any_item"
 goal_items = ["iron_chests_next:chest_1_copper"]
 goal_count = 1
 rewards = ["minecraft:copper_ingot*8"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 82
@@ -1567,7 +1567,7 @@ goal_type = "any_item"
 goal_items = ["iron_chests_next:chest_2_iron"]
 goal_count = 1
 rewards = ["minecraft:iron_ingot*8"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 83
@@ -1585,7 +1585,7 @@ goal_type = "any_item"
 goal_items = ["iron_chests_next:chest_3_gold"]
 goal_count = 1
 rewards = ["minecraft:gold_ingot*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 84
@@ -1603,7 +1603,7 @@ goal_type = "any_item"
 goal_items = ["iron_chests_next:chest_4_diamond"]
 goal_count = 1
 rewards = ["minecraft:diamond*4"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 85
@@ -1621,7 +1621,7 @@ goal_type = "any_item"
 goal_items = ["iron_chests_next:chest_5_crystal", "iron_chests_next:chest_6_obsidian"]
 goal_count = 1
 rewards = ["minecraft:obsidian*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 86
@@ -1639,7 +1639,7 @@ goal_type = "any_item"
 goal_items = ["simple_drawers:oak_drawer"]
 goal_count = 4
 rewards = ["simple_drawers:drawer_key*1"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 87
@@ -1657,7 +1657,7 @@ goal_type = "any_item"
 goal_items = ["simple_drawers:spruce_drawer", "simple_drawers:birch_drawer"]
 goal_count = 1
 rewards = ["simple_drawers:oak_drawer*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 88
@@ -1675,7 +1675,7 @@ goal_type = "any_item"
 goal_items = ["simple_drawers:iron_drawer"]
 goal_count = 1
 rewards = ["simple_drawers:capacity_upgrade*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 89
@@ -1693,7 +1693,7 @@ goal_type = "any_item"
 goal_items = ["simple_drawers:void_upgrade", "simple_drawers:capacity_upgrade"]
 goal_count = 1
 rewards = ["simple_drawers:iron_drawer*2"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 90
@@ -1711,7 +1711,7 @@ goal_type = "any_item"
 goal_items = ["trashcans:item_trash_can"]
 goal_count = 1
 rewards = ["trashcans:liquid_trash_can*1"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 91
@@ -1729,7 +1729,7 @@ goal_type = "any_item"
 goal_items = ["trashcans:liquid_trash_can"]
 goal_count = 1
 rewards = ["minecraft:bucket*1"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 92
@@ -1747,7 +1747,7 @@ goal_type = "any_item"
 goal_items = ["trashcans:energy_trash_can"]
 goal_count = 1
 rewards = ["minecraft:redstone*16"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 93
@@ -1765,7 +1765,7 @@ goal_type = "any_item"
 goal_items = ["cratedelight:apple_crate", "cratedelight:bread_bag", "cratedelight:cookie_bag"]
 goal_count = 1
 rewards = ["minecraft:apple*16"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 94
@@ -1783,7 +1783,7 @@ goal_type = "any_item"
 goal_items = ["lootbags:bag_opener"]
 goal_count = 1
 rewards = ["lootbags:bag_recycler*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 95
@@ -1801,7 +1801,7 @@ goal_type = "any_item"
 goal_items = ["ae2:certus_quartz_crystal"]
 goal_count = 8
 rewards = ["ae2:charged_certus_quartz_crystal*4"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 96
@@ -1819,7 +1819,7 @@ goal_type = "any_item"
 goal_items = ["ae2:fluix_crystal"]
 goal_count = 8
 rewards = ["ae2:fluix_glass_cable*16"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 97
@@ -1837,7 +1837,7 @@ goal_type = "any_item"
 goal_items = ["ae2:logic_processor_press", "ae2:calculation_processor_press", "ae2:engineering_processor_press", "ae2:silicon_press"]
 goal_count = 1
 rewards = ["ae2:inscriber*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 98
@@ -1855,7 +1855,7 @@ goal_type = "any_item"
 goal_items = ["ae2:inscriber"]
 goal_count = 1
 rewards = ["minecraft:redstone*16", "minecraft:gold_ingot*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 99
@@ -1873,7 +1873,7 @@ goal_type = "any_item"
 goal_items = ["ae2:logic_processor", "ae2:calculation_processor", "ae2:engineering_processor"]
 goal_count = 4
 rewards = ["ae2:engineering_processor*4"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 100
@@ -1891,7 +1891,7 @@ goal_type = "any_item"
 goal_items = ["ae2:energy_acceptor", "ae2:cable_energy_acceptor"]
 goal_count = 1
 rewards = ["ae2:fluix_smart_cable*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 101
@@ -1909,7 +1909,7 @@ goal_type = "any_item"
 goal_items = ["ae2:controller"]
 goal_count = 1
 rewards = ["ae2:fluix_smart_dense_cable*4"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 102
@@ -1927,7 +1927,7 @@ goal_type = "any_item"
 goal_items = ["ae2:drive"]
 goal_count = 1
 rewards = ["ae2:item_storage_cell_1k*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 103
@@ -1945,7 +1945,7 @@ goal_type = "any_item"
 goal_items = ["ae2:item_storage_cell_1k", "ae2:item_storage_cell_4k"]
 goal_count = 1
 rewards = ["ae2:item_storage_cell_4k*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 104
@@ -1963,7 +1963,7 @@ goal_type = "any_item"
 goal_items = ["ae2:crafting_terminal"]
 goal_count = 1
 rewards = ["ae2:fluix_glass_cable*16"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 105
@@ -1981,7 +1981,7 @@ goal_type = "any_item"
 goal_items = ["ae2:item_storage_cell_16k", "ae2:item_storage_cell_64k", "ae2:item_storage_cell_256k"]
 goal_count = 1
 rewards = ["ae2:item_storage_cell_64k*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 106
@@ -1999,7 +1999,7 @@ goal_type = "any_item"
 goal_items = ["metaae2:vault_1", "metaae2:vault_2"]
 goal_count = 1
 rewards = ["metaae2:speed_card*2"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 107
@@ -2017,7 +2017,7 @@ goal_type = "any_item"
 goal_items = ["metaae2:crafter", "metaae2:collector", "metaae2:remote"]
 goal_count = 1
 rewards = ["metaae2:port*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 108
@@ -2034,7 +2034,7 @@ task_label = "Complete 80 total quests"
 goal_type = "completed_quests"
 goal_required = 80
 rewards = ["lootbags:rare_bag*1", "minecraft:netherite_ingot*1"]
-prestige_points = 5
+prestige_points = 3
 
 [[quest]]
 id = 109
@@ -2052,7 +2052,7 @@ goal_type = "any_item"
 goal_items = ["energizedpower:coal_engine"]
 goal_count = 1
 rewards = ["minecraft:coal*32"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 110
@@ -2070,7 +2070,7 @@ goal_type = "any_item"
 goal_items = ["energizedpower:heat_generator"]
 goal_count = 1
 rewards = ["minecraft:lava_bucket*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 111
@@ -2088,7 +2088,7 @@ goal_type = "any_item"
 goal_items = ["energizedpower:solar_panel_1", "energizedpower:solar_panel_2"]
 goal_count = 1
 rewards = ["energizedpower:solar_panel_2*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 112
@@ -2106,7 +2106,7 @@ goal_type = "any_item"
 goal_items = ["energizedpower:tin_cable", "energizedpower:copper_cable", "energizedpower:gold_cable"]
 goal_count = 8
 rewards = ["energizedpower:copper_cable*16"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 113
@@ -2124,7 +2124,7 @@ goal_type = "any_item"
 goal_items = ["energizedpower:battery_box"]
 goal_count = 1
 rewards = ["energizedpower:battery_2*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 114
@@ -2142,7 +2142,7 @@ goal_type = "any_item"
 goal_items = ["energizedpower:powered_furnace"]
 goal_count = 1
 rewards = ["minecraft:raw_iron*16"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 115
@@ -2160,7 +2160,7 @@ goal_type = "any_item"
 goal_items = ["energizedpower:crusher"]
 goal_count = 1
 rewards = ["minecraft:iron_ingot*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 116
@@ -2178,7 +2178,7 @@ goal_type = "any_item"
 goal_items = ["energizedpower:alloy_furnace"]
 goal_count = 1
 rewards = ["energizedpower:advanced_alloy_ingot*4"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 117
@@ -2196,7 +2196,7 @@ goal_type = "any_item"
 goal_items = ["energizedpower:assembling_machine"]
 goal_count = 1
 rewards = ["minecraft:redstone*16"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 118
@@ -2214,7 +2214,7 @@ goal_type = "any_item"
 goal_items = ["energizedpower:auto_crafter", "energizedpower:advanced_auto_crafter"]
 goal_count = 1
 rewards = ["energizedpower:energizer*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 119
@@ -2232,7 +2232,7 @@ goal_type = "any_item"
 goal_items = ["energizedpower:advanced_crusher", "energizedpower:advanced_powered_furnace", "energizedpower:advanced_battery_box"]
 goal_count = 1
 rewards = ["energizedpower:solar_panel_4*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 120
@@ -2250,7 +2250,7 @@ goal_type = "any_item"
 goal_items = ["energizedpower:charger", "energizedpower:advanced_charger", "energizedpower:energizer"]
 goal_count = 1
 rewards = ["minecraft:gold_ingot*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 121
@@ -2268,7 +2268,7 @@ goal_type = "any_item"
 goal_items = ["exdeorum:mechanical_hammer"]
 goal_count = 1
 rewards = ["minecraft:cobblestone*64"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 122
@@ -2286,7 +2286,7 @@ goal_type = "any_item"
 goal_items = ["exdeorum:mechanical_sieve"]
 goal_count = 1
 rewards = ["exdeorum:iron_mesh*1", "minecraft:gravel*64"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 123
@@ -2304,7 +2304,7 @@ goal_type = "any_item"
 goal_items = ["exdeorum:oak_compressed_sieve"]
 goal_count = 1
 rewards = ["exdeorum:diamond_mesh*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 124
@@ -2322,7 +2322,7 @@ goal_type = "any_item"
 goal_items = ["exdeorum:golden_mesh", "exdeorum:diamond_mesh"]
 goal_count = 1
 rewards = ["exdeorum:netherite_mesh*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 125
@@ -2340,7 +2340,7 @@ goal_type = "any_item"
 goal_items = ["metapower:generator_1", "metapower:generator_2"]
 goal_count = 1
 rewards = ["metapower:battery*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 126
@@ -2358,7 +2358,7 @@ goal_type = "any_item"
 goal_items = ["metapower:generator_3", "metapower:generator_4"]
 goal_count = 1
 rewards = ["minecraft:diamond_block*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 127
@@ -2376,7 +2376,7 @@ goal_type = "any_item"
 goal_items = ["energizedpower:advanced_alloy_block", "energizedpower:advanced_alloy_ingot"]
 goal_count = 2
 rewards = ["energizedpower:copper_cable*16"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 128
@@ -2394,7 +2394,7 @@ goal_type = "any_item"
 goal_items = ["energizedpower:solar_panel_3", "energizedpower:solar_panel_4"]
 goal_count = 1
 rewards = ["energizedpower:battery_4*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 129
@@ -2412,7 +2412,7 @@ goal_type = "any_item"
 goal_items = ["energizedpower:elite_powered_furnace", "energizedpower:advanced_crusher"]
 goal_count = 1
 rewards = ["minecraft:diamond*4"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 130
@@ -2430,7 +2430,7 @@ goal_type = "any_item"
 goal_items = ["hostile_neural_networks:blank_data_model"]
 goal_count = 1
 rewards = ["hostile_neural_networks:prediction_matrix*16"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 131
@@ -2448,7 +2448,7 @@ goal_type = "any_item"
 goal_items = ["hostile_neural_networks:deep_learner"]
 goal_count = 1
 rewards = ["hostile_neural_networks:data_model_zombie*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 132
@@ -2466,7 +2466,7 @@ goal_type = "any_item"
 goal_items = ["hostile_neural_networks:simulation_chamber"]
 goal_count = 1
 rewards = ["hostile_neural_networks:prediction_matrix*32"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 133
@@ -2484,7 +2484,7 @@ goal_type = "any_item"
 goal_items = ["hostile_neural_networks:overworld_prediction"]
 goal_count = 4
 rewards = ["minecraft:iron_ingot*8", "minecraft:redstone*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 134
@@ -2502,7 +2502,7 @@ goal_type = "any_item"
 goal_items = ["hostile_neural_networks:nether_prediction"]
 goal_count = 4
 rewards = ["minecraft:blaze_rod*4", "minecraft:quartz*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 135
@@ -2520,7 +2520,7 @@ goal_type = "any_item"
 goal_items = ["hostile_neural_networks:end_prediction"]
 goal_count = 4
 rewards = ["minecraft:ender_pearl*4", "minecraft:chorus_fruit*4"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 136
@@ -2538,7 +2538,7 @@ goal_type = "any_item"
 goal_items = ["hostile_neural_networks:loot_fabricator"]
 goal_count = 1
 rewards = ["hostile_neural_networks:prediction_matrix*32"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 137
@@ -2556,7 +2556,7 @@ goal_type = "any_item"
 goal_items = ["hostile_neural_networks:prediction_zombie", "hostile_neural_networks:prediction_skeleton"]
 goal_count = 1
 rewards = ["minecraft:bone*16"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 138
@@ -2574,7 +2574,7 @@ goal_type = "any_item"
 goal_items = ["hostile_neural_networks:prediction_creeper", "hostile_neural_networks:prediction_spider"]
 goal_count = 1
 rewards = ["minecraft:gunpowder*16"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 139
@@ -2592,7 +2592,7 @@ goal_type = "any_item"
 goal_items = ["hostile_neural_networks:prediction_blaze", "hostile_neural_networks:prediction_ghast"]
 goal_count = 1
 rewards = ["minecraft:ghast_tear*4"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 140
@@ -2610,7 +2610,7 @@ goal_type = "any_item"
 goal_items = ["hostile_neural_networks:prediction_enderman", "hostile_neural_networks:prediction_shulker"]
 goal_count = 1
 rewards = ["minecraft:shulker_shell*2"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 141
@@ -2628,7 +2628,7 @@ goal_type = "any_item"
 goal_items = ["hostile_neural_networks:data_model_wither_skeleton", "hostile_neural_networks:prediction_wither_skeleton"]
 goal_count = 1
 rewards = ["minecraft:wither_skeleton_skull*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 142
@@ -2646,7 +2646,7 @@ goal_type = "any_item"
 goal_items = ["hostile_neural_networks:data_model_guardian", "hostile_neural_networks:data_model_witch"]
 goal_count = 1
 rewards = ["minecraft:prismarine_shard*16"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 143
@@ -2664,7 +2664,7 @@ goal_type = "any_item"
 goal_items = ["hostile_neural_networks:data_model_wither", "hostile_neural_networks:data_model_ender_dragon"]
 goal_count = 1
 rewards = ["lootbags:epic_bag*1", "hostile_neural_networks:prediction_matrix*32"]
-prestige_points = 4
+prestige_points = 2
 
 [[quest]]
 id = 144
@@ -2681,7 +2681,7 @@ task_label = "Complete 110 total quests"
 goal_type = "completed_quests"
 goal_required = 110
 rewards = ["lootbags:legendary_bag*1", "minecraft:nether_star*1"]
-prestige_points = 6
+prestige_points = 5
 
 [[quest]]
 id = 145
@@ -2699,7 +2699,7 @@ goal_type = "any_item"
 goal_items = ["sky_gadgets:slime_boots"]
 goal_count = 1
 rewards = ["minecraft:slime_ball*8"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 146
@@ -2717,7 +2717,7 @@ goal_type = "any_item"
 goal_items = ["sky_gadgets:slime_sling"]
 goal_count = 1
 rewards = ["minecraft:emerald*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 147
@@ -2735,7 +2735,7 @@ goal_type = "any_item"
 goal_items = ["elevator:white_elevator", "elevator:light_gray_elevator", "elevator:black_elevator"]
 goal_count = 2
 rewards = ["minecraft:ender_pearl*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 148
@@ -2753,7 +2753,7 @@ goal_type = "any_item"
 goal_items = ["torchmaster:megatorch"]
 goal_count = 1
 rewards = ["minecraft:glowstone*16", "minecraft:diamond*2"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 149
@@ -2771,7 +2771,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:slime_block"]
 goal_count = 1
 rewards = ["minecraft:slime_ball*9"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 150
@@ -2789,7 +2789,7 @@ goal_type = "any_item"
 goal_items = ["simplylight:edge_light", "minecraft:lantern"]
 goal_count = 1
 rewards = ["minecraft:lantern*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 151
@@ -2807,7 +2807,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:iron_pickaxe"]
 goal_count = 1
 rewards = ["minecraft:iron_ingot*8"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 152
@@ -2825,7 +2825,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:diamond_pickaxe"]
 goal_count = 1
 rewards = ["minecraft:diamond*4"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 153
@@ -2843,7 +2843,7 @@ goal_type = "any_item"
 goal_items = ["exdeorum:compressed_stone_hammer", "exdeorum:compressed_iron_hammer", "exdeorum:compressed_diamond_hammer"]
 goal_count = 1
 rewards = ["exdeorum:netherite_hammer*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 154
@@ -2861,7 +2861,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:anvil"]
 goal_count = 1
 rewards = ["minecraft:experience_bottle*16"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 155
@@ -2879,7 +2879,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:enchanting_table"]
 goal_count = 1
 rewards = ["minecraft:bookshelf*8", "minecraft:lapis_lazuli*32"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 156
@@ -2897,7 +2897,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:diamond_chestplate"]
 goal_count = 1
 rewards = ["minecraft:golden_apple*4"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 157
@@ -2915,7 +2915,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:netherite_pickaxe", "minecraft:netherite_sword"]
 goal_count = 1
 rewards = ["minecraft:netherite_ingot*2"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 158
@@ -2933,7 +2933,7 @@ goal_type = "any_item"
 goal_items = ["apotheosis:gem_dust"]
 goal_count = 4
 rewards = ["apotheosis:sigil_of_socketing*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 159
@@ -2951,7 +2951,7 @@ goal_type = "any_item"
 goal_items = ["apotheosis:reforging_table", "apotheosis:simple_reforging_table"]
 goal_count = 1
 rewards = ["minecraft:experience_bottle*32"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 160
@@ -2969,7 +2969,7 @@ goal_type = "any_item"
 goal_items = ["apotheosis:salvaging_table"]
 goal_count = 1
 rewards = ["apotheosis:gem_dust*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 161
@@ -2987,7 +2987,7 @@ goal_type = "any_item"
 goal_items = ["apotheosis:gem_cutting_table"]
 goal_count = 1
 rewards = ["apotheosis:gem_brawler*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 162
@@ -3005,7 +3005,7 @@ goal_type = "any_item"
 goal_items = ["apotheosis:augmenting_table"]
 goal_count = 1
 rewards = ["apotheosis:sigil_of_enhancement*2"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 163
@@ -3023,7 +3023,7 @@ goal_type = "any_item"
 goal_items = ["metaapotheosis:gem_loom", "metaapotheosis:boss_altar", "metaapotheosis:relic_vault"]
 goal_count = 1
 rewards = ["metaapotheosis:meta_reforger*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 164
@@ -3041,7 +3041,7 @@ goal_type = "any_item"
 goal_items = ["sky_gadgets:angel_ring"]
 goal_count = 1
 rewards = ["minecraft:totem_of_undying*1", "minecraft:emerald*4"]
-prestige_points = 4
+prestige_points = 2
 
 [[quest]]
 id = 165
@@ -3059,7 +3059,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:ender_chest"]
 goal_count = 1
 rewards = ["minecraft:shulker_box*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 166
@@ -3077,7 +3077,7 @@ goal_type = "any_item"
 goal_items = ["metagear:meta_magnet"]
 goal_count = 1
 rewards = ["metagear:module_magnet*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 167
@@ -3095,7 +3095,7 @@ goal_type = "any_item"
 goal_items = ["metagear:meta_drill", "metagear:meta_hammer"]
 goal_count = 1
 rewards = ["metagear:module_speed*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 168
@@ -3113,7 +3113,7 @@ goal_type = "any_item"
 goal_items = ["metagear:meta_blade", "metagear:meta_bow"]
 goal_count = 1
 rewards = ["metagear:module_smelt*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 169
@@ -3131,7 +3131,7 @@ goal_type = "any_item"
 goal_items = ["metagear:meta_helmet", "metagear:meta_chestplate", "metagear:meta_leggings", "metagear:meta_boots"]
 goal_count = 1
 rewards = ["minecraft:enchanted_golden_apple*2"]
-prestige_points = 4
+prestige_points = 2
 
 [[quest]]
 id = 170
@@ -3149,7 +3149,7 @@ goal_type = "any_item"
 goal_items = ["metagear:module_reach", "metagear:module_sight", "metagear:module_smelt", "metagear:module_speed"]
 goal_count = 1
 rewards = ["metagear:module_bee*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 171
@@ -3167,7 +3167,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:beacon"]
 goal_count = 1
 rewards = ["minecraft:iron_block*9"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 172
@@ -3185,7 +3185,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:golden_apple"]
 goal_count = 8
 rewards = ["minecraft:enchanted_golden_apple*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 173
@@ -3203,7 +3203,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:totem_of_undying"]
 goal_count = 1
 rewards = ["minecraft:emerald_block*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 174
@@ -3220,7 +3220,7 @@ task_label = "Complete 140 total quests"
 goal_type = "completed_quests"
 goal_required = 140
 rewards = ["lootbags:epic_bag*2", "minecraft:diamond_block*4"]
-prestige_points = 5
+prestige_points = 3
 
 [[quest]]
 id = 175
@@ -3238,7 +3238,7 @@ goal_type = "any_item"
 goal_items = ["compact_machines:shrinking_device"]
 goal_count = 1
 rewards = ["compact_machines:machine_wall*16"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 176
@@ -3256,7 +3256,7 @@ goal_type = "any_item"
 goal_items = ["compact_machines:machine_tiny"]
 goal_count = 1
 rewards = ["compact_machines:machine_tunnel*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 177
@@ -3274,7 +3274,7 @@ goal_type = "any_item"
 goal_items = ["compact_machines:machine_small"]
 goal_count = 1
 rewards = ["compact_machines:machine_wall*16"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 178
@@ -3292,7 +3292,7 @@ goal_type = "any_item"
 goal_items = ["compact_machines:machine_normal"]
 goal_count = 1
 rewards = ["compact_machines:machine_tunnel*4"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 179
@@ -3310,7 +3310,7 @@ goal_type = "any_item"
 goal_items = ["compact_machines:machine_tunnel"]
 goal_count = 2
 rewards = ["lootbags:rare_bag*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 180
@@ -3328,7 +3328,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:obsidian"]
 goal_count = 10
 rewards = ["minecraft:flint_and_steel*1", "minecraft:quartz*16"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 181
@@ -3346,7 +3346,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:netherrack", "minecraft:soul_sand"]
 goal_count = 16
 rewards = ["minecraft:nether_wart*8"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 182
@@ -3364,7 +3364,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:quartz"]
 goal_count = 16
 rewards = ["minecraft:quartz_block*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 183
@@ -3382,7 +3382,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:blaze_rod"]
 goal_count = 6
 rewards = ["minecraft:brewing_stand*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 184
@@ -3400,7 +3400,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:ghast_tear"]
 goal_count = 2
 rewards = ["minecraft:golden_carrot*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 185
@@ -3418,7 +3418,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:wither_skeleton_skull"]
 goal_count = 3
 rewards = ["minecraft:soul_sand*4"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 186
@@ -3436,7 +3436,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:nether_star"]
 goal_count = 1
 rewards = ["minecraft:beacon*1", "lootbags:epic_bag*1"]
-prestige_points = 4
+prestige_points = 2
 
 [[quest]]
 id = 187
@@ -3454,7 +3454,7 @@ goal_type = "any_item"
 goal_items = ["netherstarrecipe:netherstar_shard"]
 goal_count = 1
 rewards = ["minecraft:wither_skeleton_skull*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 188
@@ -3472,7 +3472,7 @@ goal_type = "any_item"
 goal_items = ["exdeorum:end_cake"]
 goal_count = 1
 rewards = ["minecraft:ender_eye*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 189
@@ -3490,7 +3490,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:dragon_egg", "minecraft:dragon_breath"]
 goal_count = 1
 rewards = ["minecraft:dragon_head*1", "lootbags:legendary_bag*1"]
-prestige_points = 5
+prestige_points = 3
 
 [[quest]]
 id = 190
@@ -3508,7 +3508,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:elytra"]
 goal_count = 1
 rewards = ["minecraft:firework_rocket*64"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 191
@@ -3526,7 +3526,7 @@ goal_type = "any_item"
 goal_items = ["lootbags:common_bag", "lootbags:uncommon_bag"]
 goal_count = 2
 rewards = ["lootbags:rare_bag*1"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 192
@@ -3544,7 +3544,7 @@ goal_type = "any_item"
 goal_items = ["lootbags:rare_bag", "lootbags:epic_bag"]
 goal_count = 1
 rewards = ["lootbags:epic_bag*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 193
@@ -3562,7 +3562,7 @@ goal_type = "any_item"
 goal_items = ["lootbags:legendary_bag"]
 goal_count = 1
 rewards = ["lootbags:epic_bag*2"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 194
@@ -3580,7 +3580,7 @@ goal_type = "any_item"
 goal_items = ["chance_cubes:chance_cube"]
 goal_count = 1
 rewards = ["chance_cubes:chance_cube*3"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 195
@@ -3598,7 +3598,7 @@ goal_type = "any_item"
 goal_items = ["chance_cubes:scanner"]
 goal_count = 1
 rewards = ["chance_cubes:chance_cube*4"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 196
@@ -3616,7 +3616,7 @@ goal_type = "any_item"
 goal_items = ["chance_cubes:compact_giant_cube"]
 goal_count = 1
 rewards = ["chance_cubes:chance_pendant_tier1*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 197
@@ -3634,7 +3634,7 @@ goal_type = "any_item"
 goal_items = ["chance_cubes:chance_pendant_tier1", "chance_cubes:chance_pendant_tier2"]
 goal_count = 1
 rewards = ["chance_cubes:silk_pendant*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 198
@@ -3652,7 +3652,7 @@ goal_type = "any_item"
 goal_items = ["chance_cubes:chance_icosahedron"]
 goal_count = 1
 rewards = ["chance_cubes:cube_dispenser*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 199
@@ -3670,7 +3670,7 @@ goal_type = "any_item"
 goal_items = ["villagers_in_a_box:villager_box"]
 goal_count = 1
 rewards = ["minecraft:emerald*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 200
@@ -3688,7 +3688,7 @@ goal_type = "any_item"
 goal_items = ["villagers_in_a_box:trading_post", "villagers_in_a_box:market_stall"]
 goal_count = 1
 rewards = ["villagers_in_a_box:efficiency_upgrade*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 201
@@ -3706,7 +3706,7 @@ goal_type = "any_item"
 goal_items = ["villagers_in_a_box:iron_farm", "villagers_in_a_box:crop_farm", "villagers_in_a_box:fishery"]
 goal_count = 1
 rewards = ["villagers_in_a_box:gold_speed_upgrade*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 202
@@ -3723,7 +3723,7 @@ task_label = "Complete 170 total quests"
 goal_type = "completed_quests"
 goal_required = 170
 rewards = ["lootbags:legendary_bag*2", "minecraft:nether_star*1"]
-prestige_points = 6
+prestige_points = 5
 
 [[quest]]
 id = 203
@@ -3741,7 +3741,7 @@ goal_type = "any_item"
 goal_items = ["metamachines:meta_frame"]
 goal_count = 4
 rewards = ["metamachines:meta_glass*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 204
@@ -3759,7 +3759,7 @@ goal_type = "any_item"
 goal_items = ["metamachines:bloom_engine"]
 goal_count = 1
 rewards = ["metamachines:harvest_card*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 205
@@ -3777,7 +3777,7 @@ goal_type = "any_item"
 goal_items = ["metamachines:ember_forge"]
 goal_count = 1
 rewards = ["metamachines:range_card*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 206
@@ -3795,7 +3795,7 @@ goal_type = "any_item"
 goal_items = ["metamachines:sky_quarry"]
 goal_count = 1
 rewards = ["minecraft:diamond_block*2"]
-prestige_points = 4
+prestige_points = 2
 
 [[quest]]
 id = 207
@@ -3813,7 +3813,7 @@ goal_type = "any_item"
 goal_items = ["metamachines:star_reactor"]
 goal_count = 1
 rewards = ["minecraft:nether_star*2"]
-prestige_points = 5
+prestige_points = 3
 
 [[quest]]
 id = 208
@@ -3831,7 +3831,7 @@ goal_type = "any_item"
 goal_items = ["metabees:coal_bee", "metabees:iron_bee", "metabees:coal_nest"]
 goal_count = 1
 rewards = ["metabees:iron_comb*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 209
@@ -3849,7 +3849,7 @@ goal_type = "any_item"
 goal_items = ["metabees:gold_bee", "metabees:gold_comb"]
 goal_count = 1
 rewards = ["metabees:gold_comb*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 210
@@ -3867,7 +3867,7 @@ goal_type = "any_item"
 goal_items = ["metabees:diamond_bee", "metabees:emerald_bee"]
 goal_count = 1
 rewards = ["metabees:diamond_comb*8"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 211
@@ -3885,7 +3885,7 @@ goal_type = "any_item"
 goal_items = ["metabees:netherite_bee", "metabees:netherite_comb"]
 goal_count = 1
 rewards = ["minecraft:netherite_ingot*2"]
-prestige_points = 4
+prestige_points = 2
 
 [[quest]]
 id = 212
@@ -3903,7 +3903,7 @@ goal_type = "any_item"
 goal_items = ["metamobs:mob_cage"]
 goal_count = 1
 rewards = ["metamobs:mob_net*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 213
@@ -3921,7 +3921,7 @@ goal_type = "any_item"
 goal_items = ["metaseeds:clay_seeds", "metaseeds:coal_seeds"]
 goal_count = 2
 rewards = ["metaseeds:essence_1*8"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 214
@@ -3939,7 +3939,7 @@ goal_type = "any_item"
 goal_items = ["metaseeds:amethyst_seeds", "metaseeds:amethyst_petal"]
 goal_count = 2
 rewards = ["minecraft:amethyst_shard*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 215
@@ -3957,7 +3957,7 @@ goal_type = "any_item"
 goal_items = ["metaseeds:ender_seeds", "metaseeds:ender_petal"]
 goal_count = 2
 rewards = ["minecraft:ender_pearl*8"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 216
@@ -3975,7 +3975,7 @@ goal_type = "any_item"
 goal_items = ["metaseeds:emerald_seeds", "metaseeds:emerald_petal"]
 goal_count = 1
 rewards = ["minecraft:emerald_block*2"]
-prestige_points = 4
+prestige_points = 2
 
 [[quest]]
 id = 217
@@ -3993,7 +3993,7 @@ goal_type = "any_item"
 goal_items = ["silentgems:ruby", "silentgems:sapphire"]
 goal_count = 4
 rewards = ["silentgems:ruby_block*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 218
@@ -4011,7 +4011,7 @@ goal_type = "any_item"
 goal_items = ["vastores:bronze_ingot", "vastores:electrum_ingot", "vastores:enderium_block"]
 goal_count = 4
 rewards = ["vastores:bronze_gear*4"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 219
@@ -4029,7 +4029,7 @@ goal_type = "any_item"
 goal_items = ["vastdepths:stellarite_ingot", "vastdepths:infernium_ingot"]
 goal_count = 1
 rewards = ["vastdepths:stellarite_block*1"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 220
@@ -4047,7 +4047,7 @@ goal_type = "any_item"
 goal_items = ["vastdepths:voidium_ingot", "vastdepths:voidium_stellarite_alloy_ingot"]
 goal_count = 1
 rewards = ["vastdepths:voidium_block*1"]
-prestige_points = 4
+prestige_points = 2
 
 [[quest]]
 id = 221
@@ -4065,7 +4065,7 @@ goal_type = "any_item"
 goal_items = ["factory_blocks:hazard", "factory_blocks:grate", "factory_blocks:fan"]
 goal_count = 8
 rewards = ["factory_blocks:gvent*8"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 222
@@ -4083,7 +4083,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:quartz_block", "minecraft:smooth_stone"]
 goal_count = 16
 rewards = ["minecraft:iron_block*2"]
-prestige_points = 1
+prestige_points = 0
 
 [[quest]]
 id = 223
@@ -4101,7 +4101,7 @@ goal_type = "any_item"
 goal_items = ["vastdepths:infernium_stellarite_alloy_ingot", "vastdepths:voidium_infernium_alloy_ingot"]
 goal_count = 1
 rewards = ["vastdepths:stellarite_block*1"]
-prestige_points = 4
+prestige_points = 2
 
 [[quest]]
 id = 224
@@ -4119,7 +4119,7 @@ goal_type = "any_item"
 goal_items = ["metamachines:harvest_card", "metamachines:range_card"]
 goal_count = 1
 rewards = ["metamachines:meta_lens*2"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 225
@@ -4137,7 +4137,7 @@ goal_type = "any_item"
 goal_items = ["metamobs:full_net", "metamobs:mob_net"]
 goal_count = 1
 rewards = ["metamobs:mob_cage*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 226
@@ -4155,7 +4155,7 @@ goal_type = "any_item"
 goal_items = ["sky_orchards:diamond_amber"]
 goal_count = 8
 rewards = ["minecraft:diamond_block*4"]
-prestige_points = 5
+prestige_points = 3
 
 [[quest]]
 id = 227
@@ -4173,7 +4173,7 @@ goal_type = "any_item"
 goal_items = ["metaseeds:blaze_seeds"]
 goal_count = 1
 rewards = ["minecraft:blaze_rod*16"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 228
@@ -4190,7 +4190,7 @@ task_label = "Complete 200 total quests"
 goal_type = "completed_quests"
 goal_required = 200
 rewards = ["lootbags:legendary_bag*2", "minecraft:nether_star*2"]
-prestige_points = 6
+prestige_points = 5
 
 [[quest]]
 id = 229
@@ -4200,15 +4200,15 @@ x = 16.0
 y = 35.0
 deps = []
 shape = "square"
-icon = "compact_blocks:compact_cobblestone"
-title = "Compact Cobble"
-description = "Pack cobblestone 9-to-1 with Compact Blocks."
-task_label = "Gather 4x compact cobblestone"
+icon = "exdeorum:compressed_cobblestone"
+title = "Compressed Cobble"
+description = "Pack cobblestone 9-to-1 using Ex Deorum compression."
+task_label = "Gather 4x compressed cobblestone"
 goal_type = "any_item"
-goal_items = ["compact_blocks:compact_cobblestone", "compact_blocks:double_compact_cobblestone"]
+goal_items = ["exdeorum:compressed_cobblestone"]
 goal_count = 4
-rewards = ["compact_blocks:triple_compact_cobblestone*1"]
-prestige_points = 2
+rewards = ["exdeorum:compressed_cobblestone*4"]
+prestige_points = 0
 
 [[quest]]
 id = 230
@@ -4218,15 +4218,15 @@ x = 108.0
 y = 73.0
 deps = [229]
 shape = "square"
-icon = "vastcompressed:cobblestone_3"
-title = "Vast Cobble III"
-description = "Compress cobblestone up to tier 3 in Vast Compressed."
-task_label = "Obtain cobblestone 3"
+icon = "exdeorum:compressed_gravel"
+title = "Compressed Gravel & Sand"
+description = "Compress gravel, sand, or dust for high-speed sieving."
+task_label = "Gather 4x compressed gravel/sand/dust"
 goal_type = "any_item"
-goal_items = ["vastcompressed:cobblestone_3", "vastcompressed:cobblestone_4"]
-goal_count = 1
-rewards = ["vastcompressed:cobblestone_4*1"]
-prestige_points = 2
+goal_items = ["exdeorum:compressed_gravel", "exdeorum:compressed_sand", "exdeorum:compressed_dust"]
+goal_count = 4
+rewards = ["exdeorum:compressed_dust*4"]
+prestige_points = 0
 
 [[quest]]
 id = 231
@@ -4236,15 +4236,15 @@ x = 154.0
 y = 54.0
 deps = [230]
 shape = "square"
-icon = "vastcompressed:cobblestone_6"
-title = "Vast Cobble VI"
-description = "Push compression to extreme tier 6."
-task_label = "Obtain cobblestone 6"
+icon = "exdeorum:compressed_cobblestone"
+title = "Stone Compression Hoard"
+description = "Stockpile 64 compressed cobblestone blocks."
+task_label = "Gather 64x compressed cobblestone"
 goal_type = "any_item"
-goal_items = ["vastcompressed:cobblestone_6", "vastcompressed:cobblestone_7"]
-goal_count = 1
+goal_items = ["exdeorum:compressed_cobblestone"]
+goal_count = 64
 rewards = ["minecraft:diamond_block*2"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 232
@@ -4254,15 +4254,15 @@ x = 200.0
 y = 54.0
 deps = [231]
 shape = "diamond"
-icon = "vastcompressed:cobblestone_9"
-title = "Vast Cobble IX!"
-description = "387,420,489 cobblestone in a single legendary block."
-task_label = "Obtain cobblestone 9"
+icon = "exdeorum:compressed_cobbled_deepslate"
+title = "Deep Compression Master!"
+description = "Stockpile 64 compressed deep stone variants."
+task_label = "Gather 64x compressed deep stone"
 goal_type = "any_item"
-goal_items = ["vastcompressed:cobblestone_9", "vastcompressed:cobblestone_8"]
-goal_count = 1
+goal_items = ["exdeorum:compressed_cobbled_deepslate", "exdeorum:compressed_deepslate", "exdeorum:compressed_blackstone"]
+goal_count = 64
 rewards = ["minecraft:netherite_block*2"]
-prestige_points = 8
+prestige_points = 5
 
 [[quest]]
 id = 233
@@ -4272,15 +4272,15 @@ x = 154.0
 y = 92.0
 deps = [230]
 shape = "circle"
-icon = "vastcompressed:netherrack_5"
+icon = "exdeorum:compressed_netherrack"
 title = "Compressed Dirt & Netherrack"
-description = "Compress Dirt or Netherrack to tier 5+."
-task_label = "Obtain dirt 5"
+description = "Compress Dirt, Netherrack, or End Stone."
+task_label = "Gather 8x compressed dirt/netherrack/end stone"
 goal_type = "any_item"
-goal_items = ["vastcompressed:dirt_5", "vastcompressed:netherrack_5", "vastcompressed:netherrack_8"]
-goal_count = 1
+goal_items = ["exdeorum:compressed_dirt", "exdeorum:compressed_netherrack", "exdeorum:compressed_end_stone"]
+goal_count = 8
 rewards = ["minecraft:ancient_debris*8"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 234
@@ -4298,7 +4298,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:cookie"]
 goal_count = 64
 rewards = ["minecraft:enchanted_golden_apple*2"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 235
@@ -4316,7 +4316,7 @@ goal_type = "any_item"
 goal_items = ["minecraft:gold_block"]
 goal_count = 8
 rewards = ["minecraft:golden_apple*16"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 236
@@ -4334,7 +4334,7 @@ goal_type = "any_item"
 goal_items = ["extendedcrafting:black_iron_ingot"]
 goal_count = 8
 rewards = ["extendedcrafting:black_iron_slate*4"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 237
@@ -4352,7 +4352,7 @@ goal_type = "any_item"
 goal_items = ["extendedcrafting:basic_table"]
 goal_count = 1
 rewards = ["extendedcrafting:black_iron_block*1"]
-prestige_points = 2
+prestige_points = 0
 
 [[quest]]
 id = 238
@@ -4370,7 +4370,7 @@ goal_type = "any_item"
 goal_items = ["extendedcrafting:advanced_table"]
 goal_count = 1
 rewards = ["extendedcrafting:crystaltine_ingot*4"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 239
@@ -4388,7 +4388,7 @@ goal_type = "any_item"
 goal_items = ["extendedcrafting:elite_table"]
 goal_count = 1
 rewards = ["extendedcrafting:flux_star*1"]
-prestige_points = 4
+prestige_points = 2
 
 [[quest]]
 id = 240
@@ -4406,7 +4406,7 @@ goal_type = "any_item"
 goal_items = ["extendedcrafting:ultimate_table"]
 goal_count = 1
 rewards = ["extendedcrafting:ultimate_auto_table*1"]
-prestige_points = 5
+prestige_points = 3
 
 [[quest]]
 id = 241
@@ -4424,7 +4424,7 @@ goal_type = "any_item"
 goal_items = ["extendedcrafting:compressor"]
 goal_count = 1
 rewards = ["extendedcrafting:pedestal*4"]
-prestige_points = 4
+prestige_points = 2
 
 [[quest]]
 id = 242
@@ -4442,7 +4442,7 @@ goal_type = "any_item"
 goal_items = ["extendedcrafting:ender_crafter", "extendedcrafting:auto_ender_crafter"]
 goal_count = 1
 rewards = ["minecraft:ender_pearl*16"]
-prestige_points = 3
+prestige_points = 1
 
 [[quest]]
 id = 243
@@ -4460,7 +4460,7 @@ goal_type = "any_item"
 goal_items = ["extendedcrafting:flux_star", "extendedcrafting:crystaltine_ingot"]
 goal_count = 1
 rewards = ["extendedcrafting:flux_star_block*1"]
-prestige_points = 4
+prestige_points = 2
 
 [[quest]]
 id = 244
@@ -4478,7 +4478,7 @@ goal_type = "any_item"
 goal_items = ["extendedcrafting:ultimate_singularity"]
 goal_count = 1
 rewards = ["minecraft:netherite_block*4"]
-prestige_points = 10
+prestige_points = 8
 
 [[quest]]
 id = 245
@@ -4496,7 +4496,7 @@ goal_type = "any_item"
 goal_items = ["metaae2:core_3", "metaae2:core_4"]
 goal_count = 1
 rewards = ["metaae2:speed_card*8"]
-prestige_points = 4
+prestige_points = 2
 
 [[quest]]
 id = 246
@@ -4514,7 +4514,7 @@ goal_type = "any_item"
 goal_items = ["metaae2:creative_core"]
 goal_count = 1
 rewards = ["minecraft:diamond_block*8"]
-prestige_points = 8
+prestige_points = 5
 
 [[quest]]
 id = 247
@@ -4532,7 +4532,7 @@ goal_type = "any_item"
 goal_items = ["metaae2:creative_items"]
 goal_count = 1
 rewards = ["minecraft:beacon*2"]
-prestige_points = 12
+prestige_points = 8
 
 [[quest]]
 id = 248
@@ -4550,7 +4550,7 @@ goal_type = "any_item"
 goal_items = ["metapower:creative_power"]
 goal_count = 1
 rewards = ["minecraft:nether_star*4"]
-prestige_points = 12
+prestige_points = 8
 
 [[quest]]
 id = 249
@@ -4568,7 +4568,7 @@ goal_type = "any_item"
 goal_items = ["metaapotheosis:creative_gem"]
 goal_count = 1
 rewards = ["minecraft:enchanted_golden_apple*4"]
-prestige_points = 8
+prestige_points = 5
 
 [[quest]]
 id = 250
@@ -4586,7 +4586,7 @@ goal_type = "any_item"
 goal_items = ["metamobs:creative_cage"]
 goal_count = 1
 rewards = ["lootbags:legendary_bag*2"]
-prestige_points = 8
+prestige_points = 5
 
 [[quest]]
 id = 251
@@ -4604,7 +4604,7 @@ goal_type = "any_item"
 goal_items = ["metaseeds:creative_seed"]
 goal_count = 1
 rewards = ["minecraft:diamond_block*4"]
-prestige_points = 8
+prestige_points = 5
 
 [[quest]]
 id = 252
@@ -4622,7 +4622,7 @@ goal_type = "any_item"
 goal_items = ["vaststar:alloy_core", "vaststar:deep_core", "vaststar:pressure_core", "vaststar:valor_core", "vaststar:wild_core"]
 goal_count = 1
 rewards = ["vaststar:star_seed*1"]
-prestige_points = 5
+prestige_points = 3
 
 [[quest]]
 id = 253
@@ -4640,7 +4640,7 @@ goal_type = "any_item"
 goal_items = ["vaststar:vast_star", "vaststar:vast_star_block"]
 goal_count = 1
 rewards = ["minecraft:netherite_block*4"]
-prestige_points = 10
+prestige_points = 8
 
 [[quest]]
 id = 254
@@ -4658,7 +4658,7 @@ goal_type = "any_item"
 goal_items = ["metagear:crown_of_creation"]
 goal_count = 1
 rewards = ["minecraft:dragon_egg*1", "lootbags:legendary_bag*4"]
-prestige_points = 15
+prestige_points = 12
 
 [[quest]]
 id = 255
@@ -4676,7 +4676,7 @@ goal_type = "any_item"
 goal_items = ["chance_cubes:chance_pendant_tier3"]
 goal_count = 1
 rewards = ["chance_cubes:chance_icosahedron*4"]
-prestige_points = 4
+prestige_points = 2
 
 [[quest]]
 id = 256
@@ -4693,7 +4693,7 @@ task_label = "Complete 192 quests"
 goal_type = "completed_quests"
 goal_required = 192
 rewards = ["minecraft:nether_star*4", "lootbags:legendary_bag*2"]
-prestige_points = 12
+prestige_points = 8
 
 [[quest]]
 id = 257
@@ -4710,7 +4710,7 @@ task_label = "Complete 225 quests"
 goal_type = "completed_quests"
 goal_required = 225
 rewards = ["minecraft:netherite_block*8", "minecraft:enchanted_golden_apple*8"]
-prestige_points = 18
+prestige_points = 12
 
 [[quest]]
 id = 258
@@ -4727,4 +4727,4 @@ task_label = "Complete 240 quests"
 goal_type = "completed_quests"
 goal_required = 240
 rewards = ["minecraft:beacon*4", "minecraft:dragon_egg*2", "minecraft:netherite_block*16"]
-prestige_points = 30
+prestige_points = 20

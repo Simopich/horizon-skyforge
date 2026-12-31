@@ -1,15 +1,15 @@
 format = 1
 id = "skyforge_horizon"
 name = "SkyForge: Horizon"
-version = "0.1.1-alpha"
-description = "Early Alpha — a live-tested 71-mod pure-WASM Skyblock modpack with 259 rebalanced quests across 8 chapters, Open WAILA (MIT), Building Wands (Shift+Scroll modes + 3D wireframe), Veinbreaker (3D wireframe), custom LootBags tables, Skyblock (Void) world preset, Sky Orchards, Ex Deorum, AE2, Energized Power, HNN, Compact Machines, Extended Crafting, and team-synced Prestige. Inspired by SkyFactory 4 by DarkPacks."
+version = "0.1.2-alpha"
+description = "Early Alpha — a live-tested 69-mod pure-WASM Skyblock modpack with 259 rebalanced quests across 8 chapters (224 PP), rebalanced Prestige Shop with Creative Flight, Open WAILA (MIT), Building Wands (no spear conflict + 3D wireframe), Veinbreaker (3D wireframe), custom LootBags tables, Skyblock (Void) world preset (no starter chest), Sky Orchards, Ex Deorum, AE2, Energized Power, HNN, Compact Machines, Extended Crafting, and team-synced Prestige. Inspired by SkyFactory 4 by DarkPacks."
 authors = ["Simopich"]
 game = "26.4.1"
 
 [[mods]]
 id = "skyblock_islands"
-version = "0.2.0"
-sha256 = "3dd14cff32adaf45eb642f9339d4a8909816b987f3fd086dfa2b5cef4673bf77"
+version = "0.2.1"
+sha256 = "6844fd299f848677e3ef6861e5ca1bc78e3e54f592fd0d079372d0ab9acc56d8"
 on = true
 
 [[mods]]
@@ -107,8 +107,8 @@ on = true
 # NOTE: open PR #4662 (2-line wrapped quest titles in inspector)
 [[mods]]
 id = "progression_book"
-version = "0.2.4"
-sha256 = "cd5d1d51d7adcc46b95644ba8d5ac65598a0c23cd31ba33c3a990a50c625cd56"
+version = "0.2.5"
+sha256 = "d6a024a38eaf52dfd9713d3355a2650921fe5a2ae76ea678ed23032b6850536c"
 on = true
 
 [[mods]]
@@ -192,12 +192,6 @@ sha256 = "4f5c4931c213a9341916e37880ba007b8fc2e56da10c1506efc744ffee61af81"
 on = true
 
 [[mods]]
-id = "compact_blocks"
-version = "0.1.1"
-sha256 = "bb83719b3042bf5857f1305584a86d9e85b3fb3fd7394df30dadd41946cd4382"
-on = true
-
-[[mods]]
 id = "apotheosis"
 version = "1.0.1"
 sha256 = "0170b864eee7f5718892a993f573bd11be09f1f03e9d4d664a560bc375567d4d"
@@ -243,8 +237,8 @@ on = true
 # NOTE: PR #4661 (merged; awaiting index.json rebuild)
 [[mods]]
 id = "building_wands"
-version = "0.1.0"
-sha256 = "8c2390d1b828f5b14ca0f91b047ac71916c92b334516499b62d9566c98add2d1"
+version = "0.1.1"
+sha256 = "5429f70c89f6adcacf06ed3a65b46676ed56526daa29b997e095d93b2017c622"
 on = true
 
 [[mods]]
@@ -275,12 +269,6 @@ on = true
 id = "vastdepths"
 version = "0.4.2"
 sha256 = "295bdcfe744f61acbabcdae483f4faa9dab7115b3f8f19f04bba00f740ce0d02"
-on = true
-
-[[mods]]
-id = "vastcompressed"
-version = "0.1.1"
-sha256 = "827bacfddf297e32480eb5fce18904dc1724b4470debf5f667f0b6ad67c15cdf"
 on = true
 
 [[mods]]

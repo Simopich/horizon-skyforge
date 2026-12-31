@@ -1,0 +1,6 @@
+# SkyForge: Horizon — disable classic starter chest so Chapter 1 progression is earned
+island_spacing = 512
+island_y = 64
+auto_create_on_first_join = true
+allow_reset = true
+spawn_starter_chest = false

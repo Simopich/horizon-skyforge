@@ -53,7 +53,6 @@ PACK_MODS = [
     "metaseeds",
     "metamobs",
     "iron_chests_next",
-    "compact_blocks",
     # --- RPG, Gear & Villagers (26.4.1) ---
     "apotheosis",
     "metaapotheosis",
@@ -70,7 +69,6 @@ PACK_MODS = [
     "vastores",
     "vastunify",
     "vastdepths",
-    "vastcompressed",
     "vaststar",
     "silentgems",
     "cratedelight",
