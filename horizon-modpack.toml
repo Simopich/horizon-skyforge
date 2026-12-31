@@ -221,11 +221,10 @@ version = "0.5.0"
 sha256 = "588612bdddc31559874a7185d1e8307321382437adbe104dd18fa4c557dd306b"
 on = true
 
-# NOTE: merged on horizon-mods main (fixes /veinbreaker limit <max:integer>)
 [[mods]]
 id = "veinbreaker"
-version = "0.1.1"
-sha256 = "198d90cdc8f0c1c276e6ce53cc37e187be8dbc07171184634d0c2920c5518e81"
+version = "0.1.2"
+sha256 = "8e92e4f9899df326506591b6d7c79bdb94136696e95427844da4f3f235475e69"
 on = true
 
 [[mods]]
