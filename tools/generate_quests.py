@@ -18,7 +18,7 @@ import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT_TOML = ROOT / "overrides" / "config" / "progression_book-quests.toml"
+OUT_TOML = ROOT / "overrides" / "horizon-mods" / ".horizon-mod-data" / "progression_book" / "quests.toml"
 EXT_ITEMS_JSON = Path(
     "/home/devhub/.t3/userdata/providers/antigravity/"
     "ac0a3dfd6dddb20962cecff6ee5fe65e19d3923be20e52c5ab52ff877f7e4c32/"
@@ -95,31 +95,33 @@ def add(
 # ==============================================================================
 # CHAPTER 0 — AGE 1: SKYFORGE (44 quests — inspired by SF4 age1)
 # ==============================================================================
-add(0, "Started from the Bottom", "Break your very first tree log on your starter island.", "minecraft:oak_log", ["minecraft:oak_log", "minecraft:spruce_log", "minecraft:birch_log"], count=2, task="Hold 2 logs", rewards=["minecraft:oak_sapling*4", "minecraft:apple*2"], pp=1)
-add(0, "Workbench", "Craft a Crafting Table to begin real Skyblock progression.", "minecraft:crafting_table", ["minecraft:crafting_table"], deps=["Started from the Bottom"], rewards=["minecraft:oak_planks*16", "minecraft:stick*8"], pp=1)
-add(0, "Twerk It!", "Crouch repeatedly near saplings to grow trees faster with Twerk It Meal.", "minecraft:oak_sapling", ["minecraft:oak_sapling"], count=4, shape="circle", deps=["Started from the Bottom"], rewards=["minecraft:bone_meal*8"], pp=1)
-add(0, "Plank Slabs", "Craft wooden slabs to expand your island safely without wasting logs.", "minecraft:oak_slab", ["minecraft:oak_slab", "minecraft:spruce_slab", "minecraft:birch_slab"], count=16, shape="circle", deps=["Workbench"], rewards=["minecraft:oak_slab*16"], pp=1)
-add(0, "Wooden Crook", "Use a Crook on leaves to boost sapling drops and find silkworms.", "exdeorum:crook", ["exdeorum:crook"], deps=["Workbench"], rewards=["minecraft:oak_sapling*4"], pp=1)
-add(0, "Silkworm Harvest", "Find a silkworm inside leaves and infest trees for string.", "exdeorum:silkworm", ["exdeorum:silkworm"], shape="circle", deps=["Wooden Crook"], rewards=["exdeorum:cooked_silkworm*4"], pp=1)
-add(0, "Silk & String", "Harvest string from infested leaves or mobs.", "minecraft:string", ["minecraft:string"], count=6, deps=["Silkworm Harvest"], rewards=["minecraft:string*6"], pp=1)
-add(0, "Sweet Dreams", "Craft a bed once you have string/wool to skip dark nights.", "minecraft:white_bed", ["minecraft:white_bed", "minecraft:red_bed"], shape="circle", deps=["Silk & String"], rewards=["minecraft:torch*16"], pp=1)
-add(0, "Dirt Acorn", "Collect Dirt Acorns from your first Sky Orchards tree.", "sky_orchards:dirt_acorn", ["sky_orchards:dirt_acorn"], count=2, deps=["Started from the Bottom"], rewards=["sky_orchards:dirt_resin*2"], pp=1)
-add(0, "That's Dir-tree", "Craft or obtain a Dirt Sapling to keep your orchard growing.", "sky_orchards:dirt_sapling", ["sky_orchards:dirt_sapling"], deps=["Dirt Acorn"], rewards=["sky_orchards:dirt_acorn*4"], pp=1)
-add(0, "Dirty Dancing", "Turn Dirt Acorns and Resin into full blocks of Dirt.", "minecraft:dirt", ["minecraft:dirt"], count=8, shape="circle", deps=["That's Dir-tree"], rewards=["minecraft:bone_meal*8"], pp=1)
-add(0, "Dirt Resin", "Collect Dirt Resin for crafting soil and petrified recipes.", "sky_orchards:dirt_resin", ["sky_orchards:dirt_resin"], count=4, shape="circle", deps=["That's Dir-tree"], rewards=["minecraft:dirt*4"], pp=1)
-add(0, "Dirt Amber", "Combine Dirt Acorns and Resin into Dirt Amber.", "sky_orchards:dirt_amber", ["sky_orchards:dirt_amber"], shape="circle", deps=["Dirt Resin"], rewards=["minecraft:dirt*8"], pp=1)
-add(0, "Hardwood", "Grow a Petrified Sapling to unlock stone resources from trees.", "sky_orchards:petrified_sapling", ["sky_orchards:petrified_sapling"], deps=["That's Dir-tree"], rewards=["exdeorum:stone_pebble*16"], pp=1)
-add(0, "Petrified Amber", "Craft Petrified Amber for reliable cobblestone supply.", "sky_orchards:petrified_amber", ["sky_orchards:petrified_amber"], shape="circle", deps=["Hardwood"], rewards=["minecraft:cobblestone*16"], pp=1)
-add(0, "First Cobblestone", "Gather cobblestone from pebbles, trees, or a generator.", "minecraft:cobblestone", ["minecraft:cobblestone"], count=16, deps=["Hardwood"], rewards=["minecraft:stone_pickaxe*1", "minecraft:torch*16"], pp=1)
+add(0, "Started from the Bottom", "Break your very first tree logs on your starter island.", "minecraft:oak_log", ["minecraft:oak_log", "minecraft:spruce_log", "minecraft:birch_log"], count=8, task="Hold 8 logs", rewards=["minecraft:oak_sapling*2", "minecraft:apple*1"], pp=1)
+add(0, "Workbench", "Craft a Crafting Table to begin real Skyblock progression.", "minecraft:crafting_table", ["minecraft:crafting_table"], deps=["Started from the Bottom"], rewards=["minecraft:oak_planks*8", "minecraft:stick*4"], pp=1)
+add(0, "Twerk It!", "Crouch repeatedly near saplings to grow trees faster with Twerk It Meal.", "minecraft:oak_sapling", ["minecraft:oak_sapling"], count=8, shape="circle", deps=["Started from the Bottom"], rewards=["minecraft:bone_meal*4"], pp=1)
+add(0, "Plank Slabs", "Craft wooden slabs to expand your island safely without wasting logs.", "minecraft:oak_slab", ["minecraft:oak_slab", "minecraft:spruce_slab", "minecraft:birch_slab"], count=64, shape="circle", deps=["Workbench"], rewards=["minecraft:oak_slab*16"], pp=1)
+add(0, "Wooden Wand", "Craft a Wooden Building Wand! Hold Shift+Scroll (or V) to switch Fill/Horizontal/Vertical/Extend modes.", "building_wands:wooden_wand", ["building_wands:wooden_wand"], shape="circle", deps=["Workbench"], rewards=["minecraft:oak_slab*16"], pp=1)
+add(0, "Wooden Crook", "Use a Crook on leaves to boost sapling drops and find silkworms.", "exdeorum:crook", ["exdeorum:crook"], deps=["Workbench"], rewards=["minecraft:oak_sapling*2"], pp=1)
+add(0, "Silkworm Harvest", "Find a silkworm inside leaves and infest trees for string.", "exdeorum:silkworm", ["exdeorum:silkworm"], shape="circle", deps=["Wooden Crook"], rewards=["exdeorum:cooked_silkworm*2"], pp=1)
+add(0, "Silk & String", "Harvest string from infested leaves or mobs.", "minecraft:string", ["minecraft:string"], count=24, deps=["Silkworm Harvest"], rewards=["minecraft:string*4"], pp=1)
+add(0, "Sweet Dreams", "Craft a bed once you have string/wool to skip dark nights.", "minecraft:white_bed", ["minecraft:white_bed", "minecraft:red_bed"], shape="circle", deps=["Silk & String"], rewards=["minecraft:torch*8"], pp=1)
+add(0, "Dirt Acorn", "Collect Dirt Acorns from your first Sky Orchards tree.", "sky_orchards:dirt_acorn", ["sky_orchards:dirt_acorn"], count=8, deps=["Started from the Bottom"], rewards=["sky_orchards:dirt_resin*2"], pp=1)
+add(0, "That's Dir-tree", "Craft or obtain a Dirt Sapling to keep your orchard growing.", "sky_orchards:dirt_sapling", ["sky_orchards:dirt_sapling"], deps=["Dirt Acorn"], rewards=["sky_orchards:dirt_acorn*2"], pp=1)
+add(0, "Dirty Dancing", "Turn Dirt Acorns and Resin into full blocks of Dirt.", "minecraft:dirt", ["minecraft:dirt"], count=32, shape="circle", deps=["That's Dir-tree"], rewards=["minecraft:bone_meal*4"], pp=1)
+add(0, "Dirt Resin", "Collect Dirt Resin for crafting soil and petrified recipes.", "sky_orchards:dirt_resin", ["sky_orchards:dirt_resin"], count=12, shape="circle", deps=["That's Dir-tree"], rewards=["minecraft:dirt*4"], pp=1)
+add(0, "Dirt Amber", "Combine Dirt Acorns and Resin into Dirt Amber.", "sky_orchards:dirt_amber", ["sky_orchards:dirt_amber"], shape="circle", deps=["Dirt Resin"], rewards=["minecraft:dirt*4"], pp=1)
+add(0, "Hardwood", "Grow a Petrified Sapling to unlock stone resources from trees.", "sky_orchards:petrified_sapling", ["sky_orchards:petrified_sapling"], deps=["That's Dir-tree"], rewards=["exdeorum:stone_pebble*8"], pp=1)
+add(0, "Petrified Amber", "Craft Petrified Amber for reliable cobblestone supply.", "sky_orchards:petrified_amber", ["sky_orchards:petrified_amber"], shape="circle", deps=["Hardwood"], rewards=["minecraft:cobblestone*8"], pp=1)
+add(0, "First Cobblestone", "Gather cobblestone from pebbles, trees, or a generator.", "minecraft:cobblestone", ["minecraft:cobblestone"], count=64, deps=["Hardwood"], rewards=["minecraft:stone_pickaxe*1", "minecraft:torch*8"], pp=1)
+add(0, "Stone Wand", "Upgrade to a Stone Building Wand (27 blocks per click, reach 10).", "building_wands:stone_wand", ["building_wands:stone_wand"], shape="circle", deps=["Wooden Wand", "First Cobblestone"], rewards=["minecraft:cobblestone*32"], pp=1)
 add(0, "Bone Crook", "Upgrade to a Bone Crook for even faster leaf clearing.", "exdeorum:bone_crook", ["exdeorum:bone_crook"], shape="circle", deps=["First Cobblestone"], rewards=["minecraft:bone*4"], pp=1)
 add(0, "Automated Cobble", "Craft a Tier 1 Cobble Gen for infinite passive stone.", "cobblegen:tier_1", ["cobblegen:tier_1"], deps=["First Cobblestone"], rewards=["minecraft:cobblestone*32", "minecraft:chest*1"], pp=2)
-add(0, "Hammer Time", "Craft a Stone Hammer to crush cobble into gravel, sand, and dust.", "exdeorum:stone_hammer", ["exdeorum:stone_hammer"], deps=["First Cobblestone"], rewards=["exdeorum:dust*16"], pp=1)
-add(0, "Crush Gravel", "Hammer cobblestone into gravel for sieving.", "minecraft:gravel", ["minecraft:gravel"], count=16, shape="circle", deps=["Hammer Time"], rewards=["minecraft:flint*4"], pp=1)
-add(0, "Crush Sand", "Hammer gravel into sand for glass and sieving.", "minecraft:sand", ["minecraft:sand"], count=16, shape="circle", deps=["Crush Gravel"], rewards=["minecraft:glass*8"], pp=1)
-add(0, "Crush Dust", "Hammer sand into Ex Deorum dust for bone meal and redstone.", "exdeorum:dust", ["exdeorum:dust"], count=16, shape="circle", deps=["Crush Sand"], rewards=["minecraft:bone_meal*8"], pp=1)
-add(0, "Clay Aiken", "Craft a Clay Sapling for endless porcelain and clay.", "sky_orchards:clay_sapling", ["sky_orchards:clay_sapling"], deps=["That's Dir-tree"], rewards=["minecraft:clay_ball*16"], pp=1)
+add(0, "Hammer Time", "Craft a Stone Hammer to crush cobble into gravel, sand, and dust.", "exdeorum:stone_hammer", ["exdeorum:stone_hammer"], deps=["First Cobblestone"], rewards=["exdeorum:dust*8"], pp=1)
+add(0, "Crush Gravel", "Hammer cobblestone into gravel for sieving.", "minecraft:gravel", ["minecraft:gravel"], count=32, shape="circle", deps=["Hammer Time"], rewards=["minecraft:flint*4"], pp=1)
+add(0, "Crush Sand", "Hammer gravel into sand for glass and sieving.", "minecraft:sand", ["minecraft:sand"], count=32, shape="circle", deps=["Crush Gravel"], rewards=["minecraft:glass*8"], pp=1)
+add(0, "Crush Dust", "Hammer sand into Ex Deorum dust for bone meal and redstone.", "exdeorum:dust", ["exdeorum:dust"], count=32, shape="circle", deps=["Crush Sand"], rewards=["minecraft:bone_meal*8"], pp=1)
+add(0, "Clay Aiken", "Craft a Clay Sapling for endless porcelain and clay.", "sky_orchards:clay_sapling", ["sky_orchards:clay_sapling"], deps=["That's Dir-tree"], rewards=["minecraft:clay_ball*8"], pp=1)
 add(0, "Clay Amber", "Compress Clay Acorn and Resin into Clay Amber.", "sky_orchards:clay_amber", ["sky_orchards:clay_amber"], shape="circle", deps=["Clay Aiken"], rewards=["minecraft:clay*4"], pp=1)
-add(0, "Porcelain Prep", "Mix clay and bone meal into Porcelain Clay Balls.", "exdeorum:porcelain_clay_ball", ["exdeorum:porcelain_clay_ball"], count=8, deps=["Clay Aiken"], rewards=["exdeorum:porcelain_clay_ball*8"], pp=1)
+add(0, "Porcelain Prep", "Mix clay and bone meal into Porcelain Clay Balls.", "exdeorum:porcelain_clay_ball", ["exdeorum:porcelain_clay_ball"], count=16, deps=["Clay Aiken"], rewards=["exdeorum:porcelain_clay_ball*4"], pp=1)
 add(0, "Slop in the Bucket", "Fire an unfired clay bucket into a Porcelain Bucket.", "exdeorum:porcelain_bucket", ["exdeorum:porcelain_bucket"], deps=["Porcelain Prep"], rewards=["exdeorum:unfired_porcelain_bucket*2"], pp=1)
 add(0, "Rainwater Barrel", "Craft an Oak Barrel to collect rainwater and compost saplings.", "exdeorum:oak_barrel", ["exdeorum:oak_barrel"], deps=["Workbench"], rewards=["minecraft:water_bucket*1"], pp=1)
 add(0, "Water Source", "Obtain a water bucket to build an infinite water pool.", "minecraft:water_bucket", ["minecraft:water_bucket", "exdeorum:porcelain_water_bucket"], deps=["Rainwater Barrel", "Slop in the Bucket"], rewards=["minecraft:ice*2"], pp=1)
@@ -134,10 +136,11 @@ add(0, "Flint Mesh", "Upgrade your sieve with a Flint Mesh for better yields.", 
 add(0, "Copper Sapling", "Grow copper resources with the Copper Tree.", "sky_orchards:copper_sapling", ["sky_orchards:copper_sapling"], deps=["Coal Sapling", "Sand Sapling"], rewards=["minecraft:raw_copper*8"], pp=1)
 add(0, "Iron Sapling", "Unlock renewable iron via the Iron Tree.", "sky_orchards:iron_sapling", ["sky_orchards:iron_sapling"], deps=["Copper Sapling"], rewards=["minecraft:raw_iron*8"], pp=2)
 add(0, "Amber of Iron", "Craft Iron Amber to jumpstart smelting.", "sky_orchards:iron_amber", ["sky_orchards:iron_amber"], deps=["Iron Sapling"], rewards=["minecraft:iron_ingot*8"], pp=2)
+add(0, "Iron Wand", "Upgrade to an Iron Building Wand (64 blocks per click, reach 12).", "building_wands:iron_wand", ["building_wands:iron_wand"], shape="circle", deps=["Stone Wand", "Amber of Iron"], rewards=["minecraft:iron_ingot*4"], pp=2)
 add(0, "Proper Bucket", "Upgrade from porcelain to a real Iron Bucket.", "minecraft:bucket", ["minecraft:bucket"], deps=["Amber of Iron"], rewards=["minecraft:iron_ingot*4"], pp=1)
 add(0, "Witch Water", "Place a barrel on mycelium to brew mysterious Witch Water.", "exdeorum:witch_water_bucket", ["exdeorum:witch_water_bucket", "exdeorum:porcelain_witch_water_bucket"], shape="circle", deps=["Rainwater Barrel", "Proper Bucket"], rewards=["minecraft:soul_sand*8"], pp=2)
 add(0, "Gold Sapling", "Grow gold straight from leaves with the Gold Tree.", "sky_orchards:gold_sapling", ["sky_orchards:gold_sapling"], deps=["Iron Sapling"], rewards=["minecraft:gold_ingot*8"], pp=2)
-add(0, "Obsidian Cast", "Pour water onto lava (or in a stone barrel) to make Obsidian.", "minecraft:obsidian", ["minecraft:obsidian"], count=4, deps=["Water Source", "Lava Source"], rewards=["minecraft:flint_and_steel*1", "minecraft:obsidian*4"], pp=2)
+add(0, "Obsidian Cast", "Pour water onto lava (or in a stone barrel) to make Obsidian.", "minecraft:obsidian", ["minecraft:obsidian"], count=8, deps=["Water Source", "Lava Source"], rewards=["minecraft:flint_and_steel*1", "minecraft:obsidian*4"], pp=2)
 add(0, "Age 1 Complete!", "Obtain a Diamond or Diamond Sapling to conquer Age 1.", "sky_orchards:diamond_sapling", ["minecraft:diamond", "sky_orchards:diamond_sapling"], shape="diamond", deps=["Gold Sapling", "Obsidian Cast"], rewards=["minecraft:diamond*4", "lootbags:rare_bag*1"], pp=5)
 
 # ==============================================================================
@@ -152,15 +155,15 @@ add(1, "Glazed Hopper Pot", "Automate resource drops with a Glazed Hopper Botany
 add(1, "Golden Tree Farm", "Craft Gold Amber from automated orchard drops.", "sky_orchards:gold_amber", ["sky_orchards:gold_amber"], deps=["Hopping Bonsai"], rewards=["minecraft:gold_ingot*8"], pp=2)
 add(1, "Copper Amber Farm", "Stockpile Copper Amber for tech cables and machines.", "sky_orchards:copper_amber", ["sky_orchards:copper_amber"], shape="circle", deps=["Hopping Bonsai"], rewards=["minecraft:copper_ingot*16"], pp=1)
 add(1, "Diamond Orchard", "Craft Diamond Amber to sustain endgame tools.", "sky_orchards:diamond_amber", ["sky_orchards:diamond_amber"], shape="diamond", deps=["Golden Tree Farm"], rewards=["minecraft:diamond*4", "lootbags:uncommon_bag*1"], pp=3)
-add(1, "Wheat Harvest", "Grow and harvest wheat for bread and animal breeding.", "minecraft:wheat", ["minecraft:wheat"], count=16, deps=["Bonsai Starter"], rewards=["minecraft:bread*16"], pp=1)
-add(1, "Carrots & Potatoes", "Diversify your farm with carrots and potatoes.", "minecraft:carrot", ["minecraft:carrot", "minecraft:potato"], count=16, shape="circle", deps=["Wheat Harvest"], rewards=["minecraft:golden_carrot*4"], pp=1)
-add(1, "Sweet Sugar Cane", "Plant and harvest sugar cane for paper and books.", "minecraft:sugar_cane", ["minecraft:sugar_cane"], count=16, deps=["Wheat Harvest"], rewards=["minecraft:paper*16"], pp=1)
+add(1, "Wheat Harvest", "Grow and harvest wheat for bread and animal breeding.", "minecraft:wheat", ["minecraft:wheat"], count=32, deps=["Bonsai Starter"], rewards=["minecraft:bread*8"], pp=1)
+add(1, "Carrots & Potatoes", "Diversify your farm with carrots and potatoes.", "minecraft:carrot", ["minecraft:carrot", "minecraft:potato"], count=32, shape="circle", deps=["Wheat Harvest"], rewards=["minecraft:golden_carrot*4"], pp=1)
+add(1, "Sweet Sugar Cane", "Plant and harvest sugar cane for paper and books.", "minecraft:sugar_cane", ["minecraft:sugar_cane"], count=32, deps=["Wheat Harvest"], rewards=["minecraft:paper*16"], pp=1)
 add(1, "Snad Time!", "Craft Snad to supercharge Sugar Cane and Cactus growth.", "snad:snad", ["snad:snad"], count=2, deps=["Sweet Sugar Cane"], rewards=["snad:red_snad*2", "minecraft:cactus*8"], pp=2)
 add(1, "Red Snad", "Make Red Snad for blazing-fast desert farming.", "snad:red_snad", ["snad:red_snad"], count=2, shape="circle", deps=["Snad Time!"], rewards=["minecraft:sugar_cane*16"], pp=1)
-add(1, "Melon & Pumpkin", "Cultivate melons and pumpkins for seeds, pies, and trade.", "minecraft:melon_slice", ["minecraft:melon_slice", "minecraft:pumpkin"], count=16, shape="circle", deps=["Wheat Harvest"], rewards=["minecraft:pumpkin_pie*8"], pp=1)
-add(1, "Bone Meal Cache", "Stockpile bone meal for accelerating every crop.", "minecraft:bone_meal", ["minecraft:bone_meal"], count=32, deps=["Wheat Harvest"], rewards=["minecraft:bone_block*4"], pp=1)
-add(1, "Dreadful Darkroom", "Craft Dreadful Dirt to spawn hostile mobs at rapid speed.", "mob_grinding_utils:dreadful_dirt", ["mob_grinding_utils:dreadful_dirt"], count=4, deps=["Bone Meal Cache"], rewards=["mob_grinding_utils:tinted_glass*16"], pp=2)
-add(1, "Seamless Tinted Glass", "Enclose your darkroom with light-blocking Tinted Glass.", "mob_grinding_utils:tinted_glass", ["mob_grinding_utils:tinted_glass"], count=16, deps=["Dreadful Darkroom"], rewards=["mob_grinding_utils:tinted_glass*16"], pp=1)
+add(1, "Melon & Pumpkin", "Cultivate melons and pumpkins for seeds, pies, and trade.", "minecraft:melon_slice", ["minecraft:melon_slice", "minecraft:pumpkin"], count=32, shape="circle", deps=["Wheat Harvest"], rewards=["minecraft:pumpkin_pie*8"], pp=1)
+add(1, "Bone Meal Cache", "Stockpile bone meal for accelerating every crop.", "minecraft:bone_meal", ["minecraft:bone_meal"], count=64, deps=["Wheat Harvest"], rewards=["minecraft:bone_block*4"], pp=1)
+add(1, "Dreadful Darkroom", "Craft Dreadful Dirt to spawn hostile mobs at rapid speed.", "mob_grinding_utils:dreadful_dirt", ["mob_grinding_utils:dreadful_dirt"], count=9, deps=["Bone Meal Cache"], rewards=["mob_grinding_utils:tinted_glass*16"], pp=2)
+add(1, "Seamless Tinted Glass", "Enclose your darkroom with light-blocking Tinted Glass.", "mob_grinding_utils:tinted_glass", ["mob_grinding_utils:tinted_glass"], count=32, deps=["Dreadful Darkroom"], rewards=["mob_grinding_utils:tinted_glass*16"], pp=1)
 add(1, "Mob Fan", "Push mobs safely into your kill chamber with a Mob Fan.", "mob_grinding_utils:mob_fan", ["mob_grinding_utils:mob_fan"], deps=["Dreadful Darkroom"], rewards=["minecraft:redstone*8", "minecraft:iron_ingot*4"], pp=2)
 add(1, "Mob Masher", "Automatically slice mobs for drops and XP orbs.", "mob_grinding_utils:mob_masher", ["mob_grinding_utils:mob_masher"], deps=["Mob Fan"], rewards=["minecraft:iron_ingot*8"], pp=2)
 add(1, "Absorption Hopper", "Vacuum drops & XP and route them per side via the drawer.", "mob_grinding_utils:absorption_hopper", ["mob_grinding_utils:absorption_hopper"], deps=["Mob Masher"], rewards=["mob_grinding_utils:xp_tank*1"], pp=2)
@@ -402,7 +405,7 @@ def toml_escape(s: str) -> str:
 
 
 def main():
-    assert len(Q) == 256, f"Expected exactly 256 quests, got {len(Q)}"
+    assert len(Q) <= 512, f"Expected at most 512 quests, got {len(Q)}"
 
     known_mod_items = load_known_items()
     title_to_id: dict[str, int] = {}

@@ -1,8 +1,8 @@
 format = 1
 id = "skyforge_horizon"
 name = "SkyForge: Horizon"
-version = "0.1.0-alpha"
-description = "Early Alpha — a live-tested 70-mod pure-WASM Skyblock modpack with 256 quests across 8 chapters, custom LootBags tables, Skyblock (Void) world preset, Sky Orchards, Ex Deorum, AE2, Energized Power, HNN, Compact Machines, Extended Crafting, and team-synced Prestige. Inspired by SkyFactory 4 by DarkPacks."
+version = "0.1.1-alpha"
+description = "Early Alpha — a live-tested 71-mod pure-WASM Skyblock modpack with 259 rebalanced quests across 8 chapters, Open WAILA (MIT), Building Wands (Shift+Scroll modes + 3D wireframe), Veinbreaker (3D wireframe), custom LootBags tables, Skyblock (Void) world preset, Sky Orchards, Ex Deorum, AE2, Energized Power, HNN, Compact Machines, Extended Crafting, and team-synced Prestige. Inspired by SkyFactory 4 by DarkPacks."
 authors = ["Simopich"]
 game = "26.4.1"
 
@@ -18,10 +18,11 @@ version = "0.1.0"
 sha256 = "b4c382f0c1fd2c09a311e866b05361cc47e7127cfb0c26712ed97db60b7a7418"
 on = true
 
+# NOTE: PR #4657 (merged; SplitMix64 RNG fix, awaiting index.json)
 [[mods]]
 id = "twerking"
-version = "0.1.0"
-sha256 = "a9118ed07a6b132bd868ac0feea077ff2ff2fd19a54f709fde5e631b7191984c"
+version = "0.1.1"
+sha256 = "c3dda7d454ac6cdae3d88278705fdf909af25ca4cfe36ff714118991048b86ae"
 on = true
 
 [[mods]]
@@ -32,57 +33,57 @@ on = true
 
 [[mods]]
 id = "sky_orchards"
-version = "0.1.0"
-sha256 = "06a9bc2895451f9382b02288123f27ca91d9d634aa5a5cd8a9cc02d341f57cab"
+version = "0.1.1"
+sha256 = "2094cccd58ed2653f81b458b6d8a02d938c24260971852cb26c04acd8d8e33db"
 on = true
 
 [[mods]]
 id = "botanypots_wasm"
-version = "0.2.9"
-sha256 = "0c686a4b0c8198d509c0145a64a393959ad9f3b28b3923e74f2415ae48398206"
+version = "0.2.10"
+sha256 = "aa4393bdb84623043cf83420bf96d602ad7a16cf41e2a57b02057e56e464b465"
 on = true
 
+# NOTE: open PR #4663 (porcelain_bucket world pickup + SplitMix64 + infested_leaves rebalance)
 [[mods]]
 id = "exdeorum"
-version = "0.2.2"
-sha256 = "93c58ea0ea344b371f7625a12b838ae80fc2f56e583ca30184f798a0ae0e0d1c"
+version = "0.2.6"
+sha256 = "5570ec90c258894bb9ad99e678bdf80afddaec877629de901e47178828134afc"
 on = true
 
 [[mods]]
 id = "cobblegen"
-version = "0.1.0"
-sha256 = "26d75f784af91300ac2d7d5cc18c4a11eb74ab2b218d214820f5cadbf88d0b92"
+version = "0.1.1"
+sha256 = "cc60415c334ac6f7b3cb28099b232463e920f42e6b31d99370207c423f322b98"
 on = true
 
 [[mods]]
 id = "snad"
-version = "0.1.0"
-sha256 = "c98c4cc1e8f3ed26f041cfba1e3f7cdaf5798e5cf6bb1dff3780b0d0f2ccf933"
+version = "0.1.1"
+sha256 = "86e61fa00a04c386d436caeb2c2027c66e1a28a01bd69f6484ecee9e6c95b601"
 on = true
 
 [[mods]]
 id = "simple_drawers"
-version = "0.1.1"
-sha256 = "b386fa1454ce1c03b9bbea1b54e85d8a4a844e8e9c69bbec1a98987c0e0b86b2"
+version = "0.1.2"
+sha256 = "e5509aae3b7d6ef9a7b1aa1fd6214036018c67c1f34f5d12ab2bf857e1d3ac03"
 on = true
 
 [[mods]]
 id = "trashcans"
-version = "0.1.0"
-sha256 = "549fb6c3e18b0dd6cc5a9da29d87ef5dab9bf08db8f34755665cedbeeaa89b9a"
+version = "0.1.1"
+sha256 = "a4e93eb99d6accfe438b79decc2c22751f90fba10cc29881daae749bf4a32904"
 on = true
 
 [[mods]]
 id = "mob_grinding_utils"
-version = "0.1.1"
-sha256 = "863134a75f9d79c764c72cb4b389eec085274ff31d9689003623af06a5d41a90"
+version = "0.1.2"
+sha256 = "f10470595e29729a5b673eed0d5a5fe153c70f54f4667d3cd1a8dae359cb3946"
 on = true
 
-# NOTE: mod-data server.toml/tables.json overrides for .hpack
 [[mods]]
 id = "lootbags"
-version = "0.1.2"
-sha256 = "62620509ced534bd9a4cd7e12fcd76482e2defd7108e652f808150681bd6d1d6"
+version = "0.1.3"
+sha256 = "0386cfd71767edef3ff650f5b76533e6bdf0be078c62c3e88396bae7757a9073"
 on = true
 
 [[mods]]
@@ -93,8 +94,8 @@ on = true
 
 [[mods]]
 id = "elevator"
-version = "0.1.0"
-sha256 = "6f4b102f2ceece76d7d16f1f3c41f6c9ad82b6136288ae22b3774364c3f65a4e"
+version = "0.1.1"
+sha256 = "6b860429cb09247ac3b8088e2d37d4e8684df108c2877d217f06ba9e89f51772"
 on = true
 
 [[mods]]
@@ -103,31 +104,31 @@ version = "0.1.0"
 sha256 = "b3c7d78b49cbe4441e2c8e85f6ff086e1abb00702250d6386f13c9fbb6d2cb33"
 on = true
 
-# NOTE: mod-data quests.toml fallback for .hpack overrides
+# NOTE: open PR #4662 (2-line wrapped quest titles in inspector)
 [[mods]]
 id = "progression_book"
-version = "0.2.2"
-sha256 = "869157c8f4fa21abd755d08345e7c2171c307f574e3d85089eec5d66c8e30967"
+version = "0.2.4"
+sha256 = "cd5d1d51d7adcc46b95644ba8d5ac65598a0c23cd31ba33c3a990a50c625cd56"
 on = true
 
-# NOTE: open PR #4498 (singleplayer Loading Terrain fix)
 [[mods]]
 id = "compact_machines"
-version = "0.2.1"
-sha256 = "82e326c3a44e6f1d6f81ed5d86581b66e716f015cea0687061ed9d96cde02521"
+version = "0.2.2"
+sha256 = "9c425574c23f2d66b7cfee8ad794f80c986df785982d115cf02b80d8c6a2f402"
 on = true
 
-# NOTE: mod-data server.toml fallback for .hpack overrides
+# NOTE: PR #4658 (merged; SplitMix64 RNG fix, awaiting index.json)
 [[mods]]
 id = "chance_cubes"
-version = "0.1.1"
-sha256 = "c99c6b0c8a0caadf18ff537976dfd0182ed88b99130486ca27f5bdc8707769c8"
+version = "0.1.3"
+sha256 = "7e00e943b16b94904cff2b152dcb61130068d21fd88035702a018b26aa621ce1"
 on = true
 
+# NOTE: PR #4659 (merged; SplitMix64 RNG fix, awaiting index.json)
 [[mods]]
 id = "hostile_neural_networks"
-version = "0.1.0"
-sha256 = "8f33c2bd90044c40bf7f71da91b4c25d7d26e11565ffc6cabf32943a9ea51d2a"
+version = "0.1.2"
+sha256 = "6f234c48897982634c649bd36058a5a461ada6df5099733d4845fa9e95974511"
 on = true
 
 [[mods]]
@@ -226,10 +227,24 @@ version = "0.5.0"
 sha256 = "588612bdddc31559874a7185d1e8307321382437adbe104dd18fa4c557dd306b"
 on = true
 
+# NOTE: merged on horizon-mods main (fixes /veinbreaker limit <max:integer>)
 [[mods]]
-id = "gearbox_veinminer"
-version = "0.1.3"
-sha256 = "6619fa7613007da607122558f39213d3beafcf6e03a75167bbdbb5bba925c132"
+id = "veinbreaker"
+version = "0.1.1"
+sha256 = "198d90cdc8f0c1c276e6ce53cc37e187be8dbc07171184634d0c2920c5518e81"
+on = true
+
+[[mods]]
+id = "open_waila"
+version = "0.1.0"
+sha256 = "96f7f6a3345bebbb0befdb6a6bb684e0887673733ae76f554f24c970cd47c1d1"
+on = true
+
+# NOTE: PR #4661 (merged; awaiting index.json rebuild)
+[[mods]]
+id = "building_wands"
+version = "0.1.0"
+sha256 = "8c2390d1b828f5b14ca0f91b047ac71916c92b334516499b62d9566c98add2d1"
 on = true
 
 [[mods]]
@@ -372,14 +387,14 @@ on = true
 
 [[mods]]
 id = "appleskin_plus"
-version = "2.0.4"
-sha256 = "e97c480583681d9f9b0269be6ac7242bd1704801f4513be00e50dbc65f5de918"
+version = "2.0.5"
+sha256 = "108a2618babcd73ce84c32da395b31fe518cd5cb2020880e8f85304eb4e89dfe"
 on = true
 
 [[mods]]
 id = "ench_desc"
-version = "1.0.8"
-sha256 = "cc9914224c985c5072248c37aa990cc21bbdafe0ec5c8e84facfeb12863db29b"
+version = "1.0.9"
+sha256 = "250612ec0a6757c16902af43f93fdf3b5e0b1bbf50f3c7a3a551a29f413f3ab5"
 on = true
 
 [[mods]]
@@ -414,14 +429,8 @@ on = true
 
 [[mods]]
 id = "shulkerboxtooltip_hzn"
-version = "1.0.6"
-sha256 = "c34bf72c2e7fb291491960ece79f95c2924c7a2ea099a6e92ebf889df1182b2b"
-on = true
-
-[[mods]]
-id = "smooth_swapping"
-version = "1.0.0"
-sha256 = "d8ca245a9d4eacd41bd8fd8a359dcd6c4304e33ac94ca7fb8c0e4fd8563cc503"
+version = "1.0.7"
+sha256 = "9e724e261da68a8d7b3809fa8860779d3c159d6d437cd8a71ec482b1a51a12fe"
 on = true
 
 [[mods]]

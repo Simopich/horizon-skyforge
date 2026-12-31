@@ -8,12 +8,12 @@ A live-tested **70-mod sandboxed WebAssembly (`mod.wasm`)** Skyblock modpack for
 
 ## Highlights
 
-- **70 curated pure-WASM mods** (`60` server/both + `10` client-only) — zero native-code compilation, zero Farmer's Delight add-ons without FD, zero refused/broken mods:
-  - **20 first-party Skyblock core mods:** `skyblock_islands 0.2.0` (`Skyblock (Void)` world preset), `forgiving_void`, `twerking`, `fast_leaf_decay`, `sky_orchards`, `botanypots_wasm`, `exdeorum`, `cobblegen`, `snad`, `simple_drawers`, `trashcans`, `mob_grinding_utils 0.1.1` (3D wall-mounted XP Tap), `lootbags`, `torchmaster_wasm`, `elevator`, `sky_gadgets`, `progression_book 0.2.1` (16×16 required item icons & JEI tooltips), `compact_machines 0.2.0`, `chance_cubes`, `hostile_neural_networks`.
+- **71 curated pure-WASM mods** (`62` server/both + `9` client-only) — zero native-code compilation, zero Farmer's Delight add-ons without FD, zero refused/broken mods:
+  - **20 first-party Skyblock core mods:** `skyblock_islands 0.2.0` (`Skyblock (Void)` world preset), `forgiving_void`, `twerking 0.1.1` (SplitMix64 RNG), `fast_leaf_decay`, `sky_orchards 0.1.1`, `botanypots_wasm 0.2.10`, `exdeorum 0.2.6` (`porcelain_bucket` world pickup + SplitMix64 + rebalanced `infested_leaves` + `open_waila`), `cobblegen 0.1.1`, `snad 0.1.1`, `simple_drawers 0.1.2`, `trashcans 0.1.1`, `mob_grinding_utils 0.1.2` (3D wall-mounted XP Tap), `lootbags 0.1.3`, `torchmaster_wasm`, `elevator 0.1.1`, `sky_gadgets`, `progression_book 0.2.4` (collapsible sidebar, Claim All modal, mouse pan, inventory Quests button, 2-line wrapped titles), `compact_machines 0.2.2`, `chance_cubes 0.1.3`, `hostile_neural_networks 0.1.2`.
   - **15 major tech, storage, RPG & villager mods (`26.4.1`):** `ae2_horizon`, `metaae2`, `energizedpower`, `metapower`, `extendedcrafting`, `metamachines`, `metabees`, `metaseeds`, `metamobs`, `iron_chests_next`, `compact_blocks`, `apotheosis`, `metaapotheosis`, `metagear`, `villagers_in_a_box`.
-  - **4 server/dual QoL mods (`26.4.1`):** `jei_horizon` (`R` recipes, `U` uses, `A` bookmark), `gearbox_veinminer`, `chunkmap`, `autopickup`.
+  - **6 server/dual QoL mods:** `jei_horizon` (`R` recipes, `U` uses, `A` bookmark), `veinbreaker 0.1.1` (live 3D wireframe preview, `save_tool`, AoE right-click), `open_waila 0.1.0` (MIT top-center WAILA with `PLUGIN_API.md`, `K` toggle), `building_wands 0.1.0` (MIT Wood-to-Netherite wands, `Shift+Scroll` modes, 3D wireframe, undo), `chunkmap`, `autopickup`.
   - **21 content-only Skyblock, endgame & building mods (`26.3`, verified on `26.4.1`):** `vastores`, `vastunify`, `vastdepths`, `vastcompressed`, `vaststar`, `silentgems`, `cratedelight`, `flesh_to_leather`, `netherstarrecipe`, `silk_spawners`, `salvage`, `simplylight`, `additional_lights`, `factory_blocks`, `xtonesreworked`, `mcwdoors`, `mcwfences`, `mcwpaths`, `mcwtrpdoors`, `betterfortresses`, `betterendisland`.
-  - **10 client-only visual/QoL mods:** `appleskin_plus`, `ench_desc`, `item_scroller`, `particlerain`, `pickupnotifier_port`, `rarity_tooltips`, `realistic_drops`, `shulkerboxtooltip_hzn`, `smooth_swapping`, `zoom`.
+  - **9 client-only visual/QoL mods:** `appleskin_plus`, `ench_desc`, `item_scroller`, `particlerain`, `pickupnotifier_port`, `rarity_tooltips`, `realistic_drops`, `shulkerboxtooltip_hzn`, `zoom`.
 - **256 quests across 8 chapters (`679 PP` total)** in `overrides/config/progression_book-quests.toml`, powered by **`progression_book 0.2.1`** (512-bit quest graph, scrollable chapter sidebar, pannable canvas, real 16×16 required item icon chips, `AllItems`/`AnyItem`/`CompletedQuests` goals, 12 Prestige perks across 2 pages, and multiplayer `/qteam` sync).
 - **Custom synergistic LootBags tables** (`overrides/config/lootbags-tables.json` + `lootbags-server.toml`): boosted mob drops (`14%` hostile / `28%` strong / `100%` boss) and rewarding cross-mod loot across all 5 tiers — including `slime_ball`, `slime_block`, **`sky_gadgets:slime_boots`**, **`sky_gadgets:slime_sling`**, **`sky_gadgets:angel_ring`**, Ex Deorum, Mob Grinding Utils, Compact Machines, Chance Cubes, HNN, AE2, Energized Power, Apotheosis, Extended Crafting, MetaBees, and MetaSeeds.
 - **Safe Chance Cubes default** (`overrides/config/chance_cubes-server.toml`): `enable_griefing = false` so an unlucky cube will not erase your starter void island.
@@ -34,6 +34,8 @@ Install separately into `<instance>/shaderpacks/` and enable in **Options → Vi
 - **`pixel_dusk` (`1.0.4`)** — pixel-art clouds, violet/gold sunsets, auroras, and mirror water.
 - **`softlight` (`2.4.1`)** — lightweight high-FPS atmospheric lighting (6 sky schemes).
 - **`rphoton` (`0.1.2-beta-en`)** — HDR port of Photon Shaders (best on dedicated GPUs).
+- **`lumina` (`1.1.0`, `game = "26.3"`)** — high-performance real-time shadows, physical water, and volumetric 3D clouds (*tip: set Clouds to OFF in Video Settings for custom 3D clouds*).
+- **`plume_shader` (`0.8.1`, `game = "26.3"`)** — golden light through leaves/stained glass, shifting cloud layers, rainbows, and clear water (4 presets: Lite/Balanced/High/Ultra).
 
 ## Mods Intentionally Excluded in `0.1.0-alpha`
 

@@ -15,13 +15,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_TOML = ROOT / "horizon-modpack.toml"
-OUT_HPACK = ROOT / "dist" / "skyforge_horizon-0.1.0-alpha.hpack"
+OUT_HPACK = ROOT / "dist" / "skyforge_horizon-0.1.1-alpha.hpack"
 
-# Curated, live-tested 70-mod pure-WASM Skyblock pack (60 server/both + 10 client-only)
-# Excludes inventory_hud_next (optional add-on; 3x9 overlay can clutter hotbar) and
-# essence_crops (pending upstream 26.4.1 SDK rebuild).
+# Curated, live-tested 71-mod pure-WASM Skyblock pack (62 server/both + 9 client-only)
+# Excludes smooth_swapping (annoying fly animation on shift-click), inventory_hud_next
+# (optional add-on; 3x9 overlay can clutter hotbar), and essence_crops (pending 26.4.1 SDK rebuild).
 PACK_MODS = [
-    # --- First-party Skyblock Core (20 mods) ---
+    # --- First-party Skyblock Core (22 mods) ---
     "skyblock_islands",
     "forgiving_void",
     "twerking",
@@ -61,7 +61,9 @@ PACK_MODS = [
     "villagers_in_a_box",
     # --- Server/Dual QoL (26.4.1) ---
     "jei_horizon",
-    "gearbox_veinminer",
+    "veinbreaker",
+    "open_waila",
+    "building_wands",
     "chunkmap",
     "autopickup",
     # --- Content-Only Skyblock, Endgame & Building (26.3, verified on 26.4.1) ---
@@ -95,7 +97,6 @@ PACK_MODS = [
     "rarity_tooltips",
     "realistic_drops",
     "shulkerboxtooltip_hzn",
-    "smooth_swapping",
     "zoom",
 ]
 
@@ -109,30 +110,44 @@ CLIENT_ONLY_MODS = {
     "rarity_tooltips",
     "realistic_drops",
     "shulkerboxtooltip_hzn",
-    "smooth_swapping",
     "zoom",
 }
 
 LOCAL_OVERRIDES = {
-    "compact_machines": (
-        "0.2.1",
-        "82e326c3a44e6f1d6f81ed5d86581b66e716f015cea0687061ed9d96cde02521",
-        "open PR #4498 (singleplayer Loading Terrain fix)",
+    "veinbreaker": (
+        "0.1.1",
+        "198d90cdc8f0c1c276e6ce53cc37e187be8dbc07171184634d0c2920c5518e81",
+        "merged on horizon-mods main (fixes /veinbreaker limit <max:integer>)",
+    ),
+    "building_wands": (
+        "0.1.0",
+        "8c2390d1b828f5b14ca0f91b047ac71916c92b334516499b62d9566c98add2d1",
+        "PR #4661 (merged; awaiting index.json rebuild)",
+    ),
+    "exdeorum": (
+        "0.2.6",
+        "5570ec90c258894bb9ad99e678bdf80afddaec877629de901e47178828134afc",
+        "open PR #4663 (porcelain_bucket world pickup + SplitMix64 + infested_leaves rebalance)",
     ),
     "progression_book": (
-        "0.2.2",
-        "869157c8f4fa21abd755d08345e7c2171c307f574e3d85089eec5d66c8e30967",
-        "mod-data quests.toml fallback for .hpack overrides",
+        "0.2.4",
+        "cd5d1d51d7adcc46b95644ba8d5ac65598a0c23cd31ba33c3a990a50c625cd56",
+        "open PR #4662 (2-line wrapped quest titles in inspector)",
+    ),
+    "twerking": (
+        "0.1.1",
+        "c3dda7d454ac6cdae3d88278705fdf909af25ca4cfe36ff714118991048b86ae",
+        "PR #4657 (merged; SplitMix64 RNG fix, awaiting index.json)",
     ),
     "chance_cubes": (
-        "0.1.1",
-        "c99c6b0c8a0caadf18ff537976dfd0182ed88b99130486ca27f5bdc8707769c8",
-        "mod-data server.toml fallback for .hpack overrides",
+        "0.1.3",
+        "7e00e943b16b94904cff2b152dcb61130068d21fd88035702a018b26aa621ce1",
+        "PR #4658 (merged; SplitMix64 RNG fix, awaiting index.json)",
     ),
-    "lootbags": (
+    "hostile_neural_networks": (
         "0.1.2",
-        "62620509ced534bd9a4cd7e12fcd76482e2defd7108e652f808150681bd6d1d6",
-        "mod-data server.toml/tables.json overrides for .hpack",
+        "6f234c48897982634c649bd36058a5a461ada6df5099733d4845fa9e95974511",
+        "PR #4659 (merged; SplitMix64 RNG fix, awaiting index.json)",
     ),
 }
 
@@ -149,8 +164,8 @@ def main():
         "format = 1",
         'id = "skyforge_horizon"',
         'name = "SkyForge: Horizon"',
-        'version = "0.1.0-alpha"',
-        'description = "Early Alpha — a live-tested 70-mod pure-WASM Skyblock modpack with 256 quests across 8 chapters, custom LootBags tables, Skyblock (Void) world preset, Sky Orchards, Ex Deorum, AE2, Energized Power, HNN, Compact Machines, Extended Crafting, and team-synced Prestige. Inspired by SkyFactory 4 by DarkPacks."',
+        'version = "0.1.1-alpha"',
+        'description = "Early Alpha — a live-tested 71-mod pure-WASM Skyblock modpack with 259 rebalanced quests across 8 chapters, Open WAILA (MIT), Building Wands (Shift+Scroll modes + 3D wireframe), Veinbreaker (3D wireframe), custom LootBags tables, Skyblock (Void) world preset, Sky Orchards, Ex Deorum, AE2, Energized Power, HNN, Compact Machines, Extended Crafting, and team-synced Prestige. Inspired by SkyFactory 4 by DarkPacks."',
         'authors = ["Simopich"]',
         'game = "26.4.1"',
         "",
