@@ -1,0 +1,7 @@
+# SkyForge: Horizon — Chance Cubes Server Config
+# Griefing disabled by default so an unlucky cube won't delete your starter Skyblock island!
+enable_griefing = false
+enable_giant_cubes = true
+max_entity_spawn = 12
+min_chance = -100
+max_chance = 100
