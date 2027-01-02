@@ -1,8 +1,8 @@
 format = 1
 id = "skyforge_horizon"
 name = "SkyForge: Horizon"
-version = "0.1.2-alpha"
-description = "Early Alpha — a live-tested 69-mod pure-WASM Skyblock modpack with 259 rebalanced quests across 8 chapters (224 PP), rebalanced Prestige Shop with Creative Flight, Open WAILA (MIT), Building Wands (no spear conflict + 3D wireframe), Veinbreaker (3D wireframe), custom LootBags tables, Skyblock (Void) world preset (no starter chest), Sky Orchards, Ex Deorum, AE2, Energized Power, HNN, Compact Machines, Extended Crafting, and team-synced Prestige. Inspired by SkyFactory 4 by DarkPacks."
+version = "0.1.3-alpha"
+description = "Early Alpha — a live-tested 70-mod pure-WASM Skyblock modpack with Pipez (WASM), 259 rebalanced quests across 8 chapters (224 PP), rebalanced Prestige Shop with Creative Flight, Open WAILA (MIT), Building Wands (no spear conflict + 3D wireframe), Veinbreaker (3D wireframe), custom LootBags tables, Skyblock (Void) world preset (no starter chest), Sky Orchards, Ex Deorum, AE2, Energized Power, HNN, Compact Machines, Extended Crafting, and team-synced Prestige. Inspired by SkyFactory 4 by DarkPacks."
 authors = ["Simopich"]
 game = "26.4.1"
 
@@ -72,6 +72,13 @@ on = true
 id = "trashcans"
 version = "0.1.1"
 sha256 = "a4e93eb99d6accfe438b79decc2c22751f90fba10cc29881daae749bf4a32904"
+on = true
+
+# NOTE: PR #4837 (open; awaiting merge into horizon-mods index.json)
+[[mods]]
+id = "pipez_wasm"
+version = "0.1.0"
+sha256 = "9d809737f227de2ff60ac6c7b8df695f26b7cddbda391b9cdd6a08c321d157ff"
 on = true
 
 [[mods]]
