@@ -111,11 +111,11 @@ version = "0.1.0"
 sha256 = "b3c7d78b49cbe4441e2c8e85f6ff086e1abb00702250d6386f13c9fbb6d2cb33"
 on = true
 
-# NOTE: open PR #4662 (2-line wrapped quest titles in inspector)
+# NOTE: v0.2.6 (explicit error screen instead of silent fallback to 16 default quests)
 [[mods]]
 id = "progression_book"
-version = "0.2.5"
-sha256 = "d6a024a38eaf52dfd9713d3355a2650921fe5a2ae76ea678ed23032b6850536c"
+version = "0.2.6"
+sha256 = "ff00903309315360dd207722d35d812fe64d0c25a939f1c20d044ccdc8c5ab3c"
 on = true
 
 [[mods]]
